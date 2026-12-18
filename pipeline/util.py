@@ -17,7 +17,7 @@ ROOT = Path(os.environ.get("OTWIRE_ROOT", Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 DOCS = ROOT / "docs"
 
-CATEGORIES = ["Products", "Deals", "Research", "Security", "Standards & Policy"]
+CATEGORIES = ["Technology", "Business & Markets", "Policy & Regulation", "Security", "Research", "Industry"]
 SOURCE_TYPES = ["gov", "research", "media", "vendor"]
 
 

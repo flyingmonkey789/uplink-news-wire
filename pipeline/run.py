@@ -4,13 +4,15 @@ Usage:
   python -m pipeline.run                 # normal run (needs ANTHROPIC_API_KEY)
   python -m pipeline.run --dry-run       # do everything, write nothing
   python -m pipeline.run --mock-editor   # heuristic scores, no API calls (for testing)
+  python -m pipeline.run --as-of 2026-11-20   # replay one past day (used by pipeline.backfill)
 """
 from __future__ import annotations
 
 import argparse
 import json
 import re
-from datetime import timedelta
+from datetime import datetime, time as dtime, timedelta
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -147,6 +149,9 @@ def main(argv=None) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock-editor", action="store_true")
+    ap.add_argument("--as-of", metavar="YYYY-MM-DD",
+                    help="replay a past day: Google News queries are limited to that day, "
+                         "stories count toward that day's caps, feed-health issues are skipped")
     args = ap.parse_args(argv)
 
     cfg = load_yaml("config.yaml")
@@ -162,7 +167,15 @@ def main(argv=None) -> None:
     seen: dict = state.setdefault("seen", {})
     gcache: dict = state.setdefault("gnews_cache", {})
     stories: list = load_json(STORIES_PATH, [])
-    now = now_utc()
+    queries_cfg = load_yaml("queries.yaml")
+    if args.as_of:
+        day = datetime.strptime(args.as_of, "%Y-%m-%d").date()
+        # "now" = the last minute of that day in the site's timezone
+        now = datetime.combine(day, dtime(23, 59), ZoneInfo(tz)).astimezone(now_utc().tzinfo)
+        defaults = queries_cfg.setdefault("defaults", {})
+        defaults["window"] = f"after:{day.isoformat()} before:{(day + timedelta(days=1)).isoformat()}"
+    else:
+        now = now_utc()
     today = local_day(now, tz)
     decisions_log: list[dict] = []
     stats = {"ts": iso(now), "fetched": 0, "new": 0, "prefiltered_out": 0, "reviewed": 0,
@@ -177,9 +190,13 @@ def main(argv=None) -> None:
 
     # 1. Fetch
     log("Fetching sources…")
-    items, health = fetch_all(load_yaml("sources.yaml"), load_yaml("queries.yaml"))
+    items, health = fetch_all(load_yaml("sources.yaml"), queries_cfg)
+    if args.as_of:  # replaying a past day: nothing from after that day, no feed-health issues
+        items = [it for it in items if it["published"] <= now]
+        failing = [o for o, h in health.items() if not h["ok"]]
+    else:
+        failing = update_health(state, health, cfg, now)
     stats["fetched"] = len(items)
-    failing = update_health(state, health, cfg, now)
     stats["failing_feeds"] = len(failing)
     log(f"  {len(items)} items from {len(health)} feeds ({len(failing)} failing)")
 

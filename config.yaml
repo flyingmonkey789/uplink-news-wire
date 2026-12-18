@@ -1,7 +1,7 @@
 # Uplink pipeline settings. Edit freely; no code changes needed.
 
 site:
-  title: Uplink
+  title: Networking News
   description: The enterprise networking news wire
   # Public URL of the site (used in feed.xml). Change after enabling Pages.
   url: https://networking.news/
@@ -29,7 +29,7 @@ publishing:
 prefilter:
   # Applied to sources NOT marked ot_native and to all Google News results.
   include:
-    - '\b(SD-?WAN|SASE|SSE|ZTNA|zero[- ]trust network\w*|secure access service edge)\b'
+    - '\b(SD-?WAN|SASE|ZTNA|zero[- ]trust network\w*|secure access service edge|security service edge)\b'
     - '\b(Wi-?Fi ?[678]|802\.11\w*|802\.3\w*|WLAN|access points?|6 ?GHz)\b'
     - '\b(Ethernet|InfiniBand|NVLink|Ultra Ethernet|UEC|RoCE|400G|800G|1\.6T|3\.2T|co-packaged optics|optical (transceiver|module|interconnect)s?|optics)\b'
     - '\b(data center|datacenter|AI) (networking|network|fabric|switch\w*|interconnect)\b'

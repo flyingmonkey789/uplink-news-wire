@@ -3,33 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uplink: Enterprise Networking News</title>
+<title>Networking News</title>
 <meta name="description" content="The most important enterprise networking news each day: product launches, deals, market research, network security and standards, updated hourly in one feed.">
 <link rel="canonical" href="https://networking.news/">
 <meta name="theme-color" content="#F5F5F7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' fill='%23FFD60A' stroke='%230A0A0A' stroke-width='3'/%3E%3Cpath d='M6 16h5l3-8 4 16 3-8h5' fill='none' stroke='%230A0A0A' stroke-width='3' stroke-linecap='square'/%3E%3C/svg%3E">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Uplink">
+<meta name="apple-mobile-web-app-title" content="Networking News">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="alternate" type="application/rss+xml" title="Uplink" href="https://networking.news/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Networking News" href="https://networking.news/feed.xml">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Uplink">
-<meta property="og:title" content="Uplink">
+<meta property="og:site_name" content="Networking News">
+<meta property="og:title" content="Networking News">
 <meta property="og:description" content="The most important enterprise networking news, updated hourly in one feed.">
 <meta property="og:url" content="https://networking.news/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The daily enterprise networking wire">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Uplink">
+<meta name="twitter:title" content="Networking News">
 <meta name="twitter:description" content="The most important enterprise networking news, updated hourly in one feed.">
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Uplink","alternateName":"Uplink News Wire","url":"https://networking.news/",
- "description":"The daily enterprise networking news wire.",
- "author":{"@type":"Person","name":"Kamden Schewitz","url":"https://www.linkedin.com/in/kschewitz/"}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Networking News","alternateName":"networking.news","url":"https://networking.news/",
+ "description":"The daily enterprise networking news wire."}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,11 +47,12 @@
     --yellow: #E3ECF8;   /* Uplink: soft blue fill where OT Wire used yellow */
     --accent: #0066CC;
     --led: #1A7F37;
-    --tag-products: #0066CC;
-    --tag-deals: #1A7F37;
-    --tag-research: #6E40C9;
-    --tag-security: #D1242F;
-    --tag-policy: #BC4C00;
+    --tag-tech: #4285F4;
+    --tag-business: #0F9D58;
+    --tag-policy: #F4B400;
+    --tag-security: #DB4437;
+    --tag-research: #A142F4;
+    --tag-industry: #5F6368;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
     --grotesk: "Space Grotesk", var(--sans);
     --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -658,7 +658,7 @@
      thick black outlines from OT Wire are dropped; fonts and image
      rounding are unchanged. */
   .hilite, .fp-name .hilite, .mast-tag .hilite { background: var(--accent); color: #fff; }
-  .tag, .st .tag, .cd-tags .tag, .art-tag { color: #fff; border: 0; }
+  .tag, .st .tag, .cd-tags .tag, .lead-m .tag, .art-tag { color: #fff; border: 0; font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: 0; text-transform: none; line-height: 1.3; padding: 3px 8px; }
   .live { background: transparent; color: var(--bg); padding: 0; display: inline-flex; align-items: center; gap: 6px; }
   .live::before { content: ""; width: 7px; height: 7px; margin: 0; border-radius: 50%; background: var(--led); box-shadow: 0 0 6px #34C759; animation: ledpulse 2s ease-in-out infinite; }
   @keyframes ledpulse { 50% { opacity: .35; } }
@@ -680,8 +680,7 @@
 <div class="fp">
   <header class="fp-top">
     <div class="fp-id">
-      <h1 class="fp-name"><mark class="hilite">Up</mark>link</h1>
-      <p class="byline">Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a></p>
+      <h1 class="fp-name">Networking News</h1>
     </div>
     <div class="fp-btns">
       <button type="button" class="mini-btn how-btn" id="openHow" aria-haspopup="dialog">How it works</button>
@@ -716,7 +715,7 @@
   </div>
   <div class="agents">
     <div class="agent">
-      <h3><span class="agent-mark" style="background:var(--tag-products)"></span>On your iPhone</h3>
+      <h3><span class="agent-mark" style="background:var(--tag-tech)"></span>On your iPhone</h3>
       <p>Open networking.news in Safari, tap the Share button, then choose Add to Home Screen. Keep Open as Web App switched on and tap Add.</p>
     </div>
     <div class="agent">
@@ -737,30 +736,30 @@
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
     </button>
   </div>
-  <p class="modal-sub">Uplink is run by a series of AI agents that maintain a continuously updated news source covering enterprise networking.</p>
+  <p class="modal-sub">Networking News is run by a series of AI agents that maintain a continuously updated news source covering enterprise networking.</p>
   <div class="agents">
     <div class="agent">
       <h3><span class="agent-mark" style="background:var(--tag-research)"></span>The Aggregation Agent</h3>
       <p>Checks more than 45 networking news, analyst, vendor and standards sources every hour for new stories.</p>
     </div>
     <div class="agent">
-      <h3><span class="agent-mark" style="background:var(--tag-deals)"></span>The Correlation Agent</h3>
+      <h3><span class="agent-mark" style="background:var(--tag-business)"></span>The Correlation Agent</h3>
       <p>Deduplicates coverage and ranks each story against a defined set of relevance criteria to exclude vendor fluff, low-severity alerts, and noise.</p>
     </div>
     <div class="agent">
-      <h3><span class="agent-mark" style="background:var(--tag-products)"></span>The Execution Agent</h3>
+      <h3><span class="agent-mark" style="background:var(--tag-tech)"></span>The Execution Agent</h3>
       <p>Publishes the highest-ranked stories to this feed, each linked to its original source.</p>
     </div>
   </div>
-  <p class="how-close">Bookmark this page and make Uplink your morning read, your midday break, or your end-of-week catch-up.</p>
+  <p class="how-close">Bookmark this page and make Networking News your morning read, your midday break, or your end-of-week catch-up.</p>
 </dialog>
 
 
 
 <footer class="fp-foot">
   <div class="ff-l">
-    <span class="ff-name"><mark class="hilite" style="border-radius:4px">Up</mark>link</span>
-    <p>A free public resource. Every headline links to its original publisher.<br>Maintained by <a href="https://www.linkedin.com/in/kschewitz/" target="_blank" rel="noopener">Kamden Schewitz</a>.</p>
+    <span class="ff-name">Networking News</span>
+    <p>A free public resource. Every headline links to its original publisher.</p>
     <nav class="ff-cats" aria-label="Sections" id="ffCats"></nav>
     <div class="ff-btns">
       <button type="button" class="mini-btn how-btn" id="copyRss">Copy RSS link</button>
@@ -778,16 +777,18 @@
 const FEED_URL = "feed.json";
 const RSS_URL = new URL("feed.xml", location.href).href;
 const CATEGORIES = [
-  { name: "Products",           color: "var(--tag-products)" },
-  { name: "Deals",              color: "var(--tag-deals)" },
-  { name: "Research",           color: "var(--tag-research)" },
-  { name: "Security",           color: "var(--tag-security)" },
-  { name: "Standards & Policy", color: "var(--tag-policy)" },
+  { name: "Technology",          color: "var(--tag-tech)",     ink: "#fff" },
+  { name: "Business & Markets",  color: "var(--tag-business)", ink: "#fff" },
+  { name: "Policy & Regulation", color: "var(--tag-policy)",   ink: "#1D1D1F" },
+  { name: "Security",            color: "var(--tag-security)", ink: "#fff" },
+  { name: "Research",            color: "var(--tag-research)", ink: "#fff" },
+  { name: "Industry",            color: "var(--tag-industry)", ink: "#fff" },
 ];
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
-const color = (n) => (CATEGORIES.find((c) => c.name === n) || {}).color || "#fff";
+const color = (n) => (CATEGORIES.find((c) => c.name === n) || {}).color || "var(--tag-industry)";
+const ink = (n) => (CATEGORIES.find((c) => c.name === n) || {}).ink || "#fff";
 const fmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" });
 const short = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" });
 const PULSE = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>';
@@ -796,7 +797,7 @@ const img = (d) => `<span class="im" style="--fb:${color(d.category)}"><span cla
 const link = (d) => `href="${esc(d.url)}" target="_blank" rel="noopener"`;
 
 const story = (d) => `<a class="st" ${link(d)}>${img(d)}
-  <span class="tag" style="background:${color(d.category)}">${esc(d.category)}</span>
+  <span class="tag" style="background:${color(d.category)};color:${ink(d.category)}">${esc(d.category)}</span>
   <span class="t">${esc(d.title)}</span><span class="s">${esc(d.summary)}</span>
   <span class="m"><time datetime="${esc(d.published)}">${fmt.format(new Date(d.published))}</time><span>${esc(d.source)}</span></span></a>`;
 

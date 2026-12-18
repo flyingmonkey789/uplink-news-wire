@@ -11,7 +11,7 @@ defaults:
 queries:
   # --- Brief's starter queries ---
   - id: sase-sdwan
-    q: '("SD-WAN" OR SASE OR SSE OR "zero trust network") (launches OR acquires OR announces OR raises)'
+    q: '("SD-WAN" OR SASE OR "security service edge" OR "zero trust network") (launches OR acquires OR announces OR raises)'
   - id: campus-wifi
     q: '("Wi-Fi 7" OR "Wi-Fi 8" OR "campus switching" OR "network access control") (launch OR announces)'
   - id: ai-networking
