@@ -8,6 +8,16 @@ urls:
   - https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal
   - https://www.fierce-network.com/wireless/fcc-oks-rocket-labs-8b-acquisition-iridium   # satellite M&A, off-topic
   - https://www.neoteo.com/en/cisa-flags-actively-exploited-cisco-and-fortinet-flaws   # overlaps the Cisco and FortiWeb stories
+  # Backfill review (Dec 18): repeat coverage of the same event, or off-region
+  - https://www.prnewswire.com/news-releases/sase-market-grows-23-percent-in-3q-2026-with-sd-wan-reshaping-vendor-leadership-according-to-delloro-group-302962567.html
+  - https://www.techtarget.com/news/crowdstrike-acquires-zscaler-creating-a-cyber-behemoth/875804/
+  - https://www.prnewswire.com/news-releases/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai-302948685.html
+  - https://www.crn.com/news/security/2026/crowdstrike-zscaler-acquisition-talks-reported-5-things-to-know
+  - https://www.lw.com/en/news/2026/11/latham-watkins-advises-applied-compute-in-acquisition-by-palo-alto-networks
+  - https://itwire.com/guest-articles/company-news/infoblox-launches-australia-realm-on-aws-giving-regulated-organisations-a-local-option-for-ddi-management-and-preemptive-security
+  - https://www.sdxcentral.com/news/cornelis-debuts-cn6000-to-double-networking-performance-for-ai-and-hpc/
+  - https://www.cnbc.com/2026/11/12/cisco-csco-q1-2027-earnings.html
+  - https://www.theglobeandmail.com/investing/markets/stocks/CSCO/pressreleases/8810330/cisco-surprises-with-q3-cy2026-sales-full-year-sales-guidance-is-solid/
 domains:
   - tech-insider.org      # low-quality rewrite site (from OT Wire)
   - marketbeat.com        # automated stock-holding spam
@@ -18,6 +28,19 @@ domains:
   # Regional outlets outside the US/Canada/UK audience (Kamden, Dec 18). Country
   # domains block every site under them; global stories still arrive via
   # US/UK/Canadian outlets.
+  # Backfill review (Dec 18): crypto/finance rewrite sites, foreign blogs, odd aggregators
+  - tokenpost.com
+  - startupfortune.com
+  - cryptobriefing.com
+  - investinglive.com
+  - meteoraweb.com
+  - biggo.com
+  - pasqualepillitteri.it
+  - thelec.net
+  - casrai.org
+  - shattered.io
+  - it                    # Italy
+  - kr                    # South Korea
   - my                    # Malaysia
   - ec                    # Ecuador
   - id                    # Indonesia
