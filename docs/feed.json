@@ -20,16 +20,6 @@
     "image": ""
   },
   {
-    "url": "https://www.neoteo.com/en/cisa-flags-actively-exploited-cisco-and-fortinet-flaws",
-    "published": "2026-12-18T02:59:33Z",
-    "category": "Security",
-    "source": "NeoTeo",
-    "sector": "Network Security",
-    "title": "Cisco and Fortinet flaws added to CISA’s KEV list",
-    "summary": "CISA added Cisco and Fortinet network security flaws to its Known Exploited Vulnerabilities catalog, signaling active exploitation of perimeter gear.",
-    "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fcisa-flags-actively-exploited-cisco-and-fortinet-flaws"
-  },
-  {
     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
     "published": "2026-12-17T23:32:20Z",
     "category": "Security",
@@ -38,26 +28,6 @@
     "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
     "summary": "A maximum-severity Cisco Secure Firewall ASA and FTD VPN web server flaw is reportedly under active attack, putting enterprise perimeter firewalls at immediate risk.",
     "image": "https://image.theregister.com/5317553.jpg?imageId=5317553&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-  },
-  {
-    "url": "https://pulse2.com/palo-alto-networks-to-acquire-clutch-security-to-secure-ai-agent-identities/",
-    "published": "2026-12-17T19:20:24Z",
-    "category": "Deals",
-    "source": "Pulse 2.0",
-    "sector": "Network Security",
-    "title": "Palo Alto Networks To Acquire Clutch Security To Secure AI Agent Identities",
-    "summary": "Palo Alto Networks plans to acquire Clutch Security to discover and secure AI agent identities across enterprises.",
-    "image": "https://cdn.pulse2.com/cdn/2025/11/Palo-Alto-Networks-feat.jpg"
-  },
-  {
-    "url": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
-    "published": "2026-12-17T17:24:32Z",
-    "category": "Security",
-    "source": "Cybersecurity Dive",
-    "sector": "Network Security",
-    "title": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
-    "summary": "Cisco confirmed active exploitation of a maximum-severity flaw in its firewalls, raising urgency for network teams to patch.",
-    "image": ""
   },
   {
     "url": "https://ccb.belgium.be/advisories/warning-critical-authentication-bypass-vulnerability-fortinet-fortiweb-exploited-wild",
@@ -77,16 +47,6 @@
     "sector": "Carrier, 5G & Connectivity",
     "title": "FCC Establishes 'Light Licensing' Framework for Spectrum Sharing",
     "summary": "The FCC established a light licensing framework for spectrum sharing, a policy shift that could ease access to shared bands for enterprise and private wireless users.",
-    "image": ""
-  },
-  {
-    "url": "https://tvnewscheck.com/regulation/article/fcc-launches-proceeding-to-prepare-7-ghz-band-for-auction/",
-    "published": "2026-12-17T16:14:07Z",
-    "category": "Standards & Policy",
-    "source": "TV News Check",
-    "sector": "Carrier, 5G & Connectivity",
-    "title": "FCC Launches Proceeding To Prepare 7 GHz Band For Auction",
-    "summary": "The FCC opened a proceeding to prepare the 7 GHz band for auction, a spectrum policy step with implications for private and carrier wireless planning.",
     "image": ""
   },
   {
@@ -110,16 +70,6 @@
     "image": "https://cdn.idc.com/document-image?containerId=lcEUR155318826"
   },
   {
-    "url": "https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal",
-    "published": "2026-12-17T15:38:32Z",
-    "category": "Deals",
-    "source": "Light Reading",
-    "sector": "Carrier, 5G & Connectivity",
-    "title": "Rocket Lab wraps Iridium deal",
-    "summary": "Rocket Lab completed its acquisition of Iridium, including its global L-band spectrum rights, following FCC approval.",
-    "image": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf3253c29056fe0aa/64885212c62638785f0518fc/LR_generic_image.png?disable=upscale&width=1200&height=630&fit=crop"
-  },
-  {
     "url": "https://feeds.fortinet.com/~/977269745/0/fortinet/news~Fortinet-Introduces-FortiAgent-to-Unify-Network-and-Security-Operations-Across-the-Security-Fabric.html",
     "published": "2026-12-17T14:00:00Z",
     "category": "Products",
@@ -128,16 +78,6 @@
     "title": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
     "summary": "Fortinet introduces FortiAgent, an AI workspace aimed at unifying network and security operations across its Security Fabric.",
     "image": ""
-  },
-  {
-    "url": "https://grafa.com/en/news/united-states/palo-alto-networks-acquires-clutch-security-ai-agents?utm_source=rss&utm_medium=feed",
-    "published": "2026-12-17T13:09:00Z",
-    "category": "Deals",
-    "source": "grafa.com",
-    "sector": "Network Security",
-    "title": "Palo Alto Networks plans Clutch Security acquisition",
-    "summary": "Palo Alto Networks plans to acquire Clutch Security, adding a security-operations technology company to its portfolio.",
-    "image": "https://media.grafa.com/cms/palo-alto-earnings-1200x671.webp"
   },
   {
     "url": "https://themalaysianreserve.com/2026/12/17/genopsys-technologies-announces-commercial-delivery-of-the-worlds-first-800g-dynamic-optical-switching-system-for-ai-networking-2/",

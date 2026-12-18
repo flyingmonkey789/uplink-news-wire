@@ -7861,7 +7861,35 @@
     "t:3374f497fa1c96ae": "2026-12-18T03:04:36Z",
     "u:cbd10fe895131f1e": "2026-12-18T03:04:36Z",
     "u:2a034bbe23b043ae": "2026-12-18T03:04:36Z",
-    "t:da6465a3c77f1c15": "2026-12-18T03:04:36Z"
+    "t:da6465a3c77f1c15": "2026-12-18T03:04:36Z",
+    "u:1944c10b023d08b8": "2026-12-18T03:14:36Z",
+    "t:bf4a6c64f1c3211b": "2026-12-18T03:14:36Z",
+    "u:60ee73a68dcc5350": "2026-12-18T03:14:36Z",
+    "t:ff4e78cd9aab0cf7": "2026-12-18T03:14:36Z",
+    "t:8c97a457e8f8eda3": "2026-12-18T03:14:36Z",
+    "u:2aec09100e351430": "2026-12-18T03:14:36Z",
+    "u:aac55d9fc4e3fcec": "2026-12-18T03:14:36Z",
+    "t:6fbf10fb4918fe39": "2026-12-18T03:14:36Z",
+    "u:913fef7a16faf9b3": "2026-12-18T03:14:36Z",
+    "t:375588d8f8bb89a3": "2026-12-18T03:14:36Z",
+    "u:ded577f83dcab741": "2026-12-18T03:14:36Z",
+    "t:ce436173bd7cdb10": "2026-12-18T03:14:36Z",
+    "u:ca170f442969e4cb": "2026-12-18T03:14:36Z",
+    "t:bef26a0f207aba16": "2026-12-18T03:14:36Z",
+    "t:a2b6571631eb9911": "2026-12-18T03:14:36Z",
+    "u:4a9ce45361ab0f9c": "2026-12-18T03:14:36Z",
+    "t:0305b01e4ce025b5": "2026-12-18T03:14:36Z",
+    "u:5c1f60cdbbcf71c6": "2026-12-18T03:14:36Z",
+    "u:0e4755bd2b0fe7e5": "2026-12-18T03:14:36Z",
+    "t:b00c93ba1bc6b3d6": "2026-12-18T03:14:36Z",
+    "t:1332ff3debc98779": "2026-12-18T03:14:36Z",
+    "u:33d58fe262458e3f": "2026-12-18T03:14:36Z",
+    "u:35a849e8ce94b365": "2026-12-18T03:14:36Z",
+    "t:6fd3ce9595468d15": "2026-12-18T03:14:36Z",
+    "t:61ce971ecfeb271e": "2026-12-18T03:14:36Z",
+    "u:64ab68ec215abcb1": "2026-12-18T03:14:36Z",
+    "u:d0d85c3e6ddbf4d8": "2026-12-18T03:14:36Z",
+    "t:d5a53748c4bc7425": "2026-12-18T03:14:36Z"
   },
   "gnews_cache": {
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQck9zSEhVTjBFaHBJbjJZYVYyczR6cnFNaUVYQWJSLVl3MWRrcFNPWlR3ajZBTzh4OEdkRl85WDJWeTFTNG84SFNqT2JkSFYxZFR0YnpaeHhqeV9zaXhuVXZVd3VOY0pwcElIWG82UzdXaGkzYW9UOHRyWnJNa3JvRDZaVTlnSTA?oc=5": "https://www.neoteo.com/en/cisa-flags-actively-exploited-cisco-and-fortinet-flaws",
@@ -7877,188 +7905,188 @@
   },
   "feeds": {
     "feed:network-world": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 20
     },
     "feed:fierce-network": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 25
     },
     "feed:light-reading": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 50
     },
     "feed:packet-pushers": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 1881
     },
     "feed:the-register": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 50
     },
     "feed:dcd": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 20
     },
     "feed:next-platform": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 84
     },
     "feed:dark-reading": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 50
     },
     "feed:securityweek": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:bleepingcomputer": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 15
     },
     "feed:delloro": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:650group": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:ietf-blog": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 611
     },
     "feed:mef": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 153
     },
     "feed:uec": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:ntia": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:cisa-advisories": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 30
     },
     "feed:cisco": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 20
     },
     "feed:cloudflare-blog": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 20
     },
     "feed:nvidia-news": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 20
     },
     "feed:fortinet-press": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 10
     },
     "feed:hpe": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 30
     },
     "feed:megaport-blog": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 394
     },
     "query:sase-sdwan": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 5
     },
     "query:campus-wifi": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 1
     },
     "query:ai-networking": {
-      "last_success": "2026-12-18T03:04:36Z",
-      "last_count": 6
+      "last_success": "2026-12-18T03:14:36Z",
+      "last_count": 5
     },
     "query:major-vendors": {
-      "last_success": "2026-12-18T03:04:36Z",
-      "last_count": 33
+      "last_success": "2026-12-18T03:14:36Z",
+      "last_count": 36
     },
     "query:outages": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 3
     },
     "query:analyst-market": {
-      "last_success": "2026-12-18T03:04:36Z",
-      "last_count": 0
+      "last_success": "2026-12-18T03:14:36Z",
+      "last_count": 1
     },
     "query:automation-aiops": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 0
     },
     "query:private5g-naas": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 12
     },
     "query:standards-policy": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 16
     },
     "query:sase-vendors": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 45
     },
     "query:dc-optics-vendors": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 34
     },
     "query:ddi-nicheco": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 1
     },
     "query:network-gear-vulns": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 46
     },
     "query:wifi-alliance-ieee": {
-      "last_success": "2026-12-18T03:04:36Z",
-      "last_count": 10
+      "last_success": "2026-12-18T03:14:36Z",
+      "last_count": 9
     },
     "query:analyst-press-rooms": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 22
     },
     "query:wire-services": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 100
     },
     "query:emerging-vendors-a": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 8
     },
     "query:emerging-vendors-b": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 4
     },
     "query:emerging-vendor-sites": {
-      "last_success": "2026-12-18T03:04:36Z",
-      "last_count": 3
+      "last_success": "2026-12-18T03:14:36Z",
+      "last_count": 2
     },
     "query:vendor-sites": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 100
     },
     "query:sdxcentral": {
-      "last_success": "2026-12-18T03:04:36Z",
+      "last_success": "2026-12-18T03:14:36Z",
       "last_count": 6
     },
     "query:gov-sites": {
-      "last_success": "2026-12-18T03:04:36Z",
-      "last_count": 18
+      "last_success": "2026-12-18T03:14:36Z",
+      "last_count": 17
     }
   },
   "next_id": 16
