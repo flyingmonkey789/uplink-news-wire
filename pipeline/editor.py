@@ -29,6 +29,8 @@ RULES
 - Startups and emerging vendors (e.g. Meter, Nile, Cato Networks, Aryaka, Alkira, Celona, NetBox Labs, Arrcus, Aria Networks, Upscale AI, Megaport, Equinix): funding rounds, launches and new platforms = 6-7. Do not penalize them for being small.
 - Partnerships score 6+ only if they ship something (an integrated product, a joint service); press-release alliances with no product = 4.
 - Analyst data: new market share, sizing or forecast numbers from Dell'Oro, 650 Group, IDC, Gartner, Omdia or Synergy = 7. SEO "market report" sites quoting CAGR to 2032 = 0-2.
+- Policy and spectrum: Standards & Policy should be 1-2 stories on a typical day. FCC/NTIA items score 7+ only when they change what enterprises can deploy: unlicensed and Wi-Fi spectrum (6 GHz, 7 GHz next to Wi-Fi, CBRS, private wireless), rules for network equipment or vendors, or enterprise broadband/connectivity rules. Licensed mobile auctions, satellite, broadcast/TV/radio, carrier deals and commissioner statements = 4-5. Several FCC actions from the same meeting are separate items, but score each on its own enterprise impact.
+- Satellite, space and consumer telecom deals (e.g. satellite operator acquisitions) are outside coverage: 3-5, even above $1B.
 - Follow-ups to events already announced (SEC filings, analyst takes, "what it means" pieces, stock moves) = 4 or lower. A closing of a large deal already announced = 6.
 - Blog posts from vendors: a technical deep-dive with original data or a new capability = 6; thought leadership and tutorials = 3-4.
 
