@@ -1,0 +1,66 @@
+# Uplink Google News queries. `when:1d` is appended automatically.
+# Never use bare "network", "networking" or "router": they match social
+# networking, crypto networks and consumer gear.
+
+defaults:
+  window: when:1d
+  hl: en-US
+  gl: US
+  ceid: US:en
+
+queries:
+  # --- Brief's starter queries ---
+  - id: sase-sdwan
+    q: '("SD-WAN" OR SASE OR SSE OR "zero trust network") (launches OR acquires OR announces OR raises)'
+  - id: campus-wifi
+    q: '("Wi-Fi 7" OR "Wi-Fi 8" OR "campus switching" OR "network access control") (launch OR announces)'
+  - id: ai-networking
+    q: '("AI networking" OR "Ultra Ethernet" OR "800G" OR "1.6T" OR InfiniBand) ("data center" OR launch)'
+  - id: major-vendors
+    q: '(Cisco OR Arista OR Juniper OR "HPE Networking" OR "Extreme Networks" OR Fortinet) (acquires OR earnings OR launches)'
+  - id: outages
+    q: '("network outage" OR "BGP" OR "DNS outage") (enterprise OR cloud OR major)'
+  - id: analyst-market
+    q: '("Dell''Oro" OR "650 Group" OR IDC) (Ethernet OR WLAN OR SD-WAN OR "data center switching") market'
+  - id: automation-aiops
+    q: '("network automation" OR AIOps OR "network observability") (launch OR acquires OR raises)'
+  - id: private5g-naas
+    q: '("private 5G" OR "network as a service" OR NaaS) enterprise'
+  - id: standards-policy
+    q: '(FCC OR NTIA OR IEEE OR IETF) (spectrum OR "6 GHz" OR standard OR ratified) networking'
+
+  # --- Coverage for sources with no RSS ---
+  - id: sase-vendors
+    q: '(Zscaler OR Netskope OR "Cato Networks" OR "Palo Alto Networks" OR Cloudflare) (launches OR acquires OR acquisition OR earnings OR announces)'
+  - id: dc-optics-vendors
+    q: '(Ciena OR Nokia OR Broadcom OR NVIDIA OR Marvell) (Ethernet OR "switch chip" OR optics OR "data center networking" OR Spectrum-X OR Tomahawk OR "scale-out" OR "scale-across")'
+  - id: ddi-nicheco
+    q: '(Infoblox OR Megaport OR Equinix OR "Extreme Networks") (launches OR acquires OR announces OR raises)'
+  - id: network-gear-vulns
+    q: '(Cisco OR Fortinet OR FortiGate OR "Palo Alto" OR "PAN-OS" OR Ivanti OR Juniper OR SonicWall OR Citrix) (vulnerability OR exploited OR zero-day OR CVE)'
+  - id: wifi-alliance-ieee
+    q: '"Wi-Fi Alliance" OR "IEEE 802.11" OR "IEEE 802.3" OR "Ultra Ethernet Consortium" OR "MEF"'
+  - id: analyst-press-rooms
+    q: 'site:idc.com OR site:gartner.com/en/newsroom OR site:delloro.com OR site:650group.com'
+    # prefiltered: IDC's site returns many non-networking reports
+  - id: wire-services
+    q: '(site:reuters.com OR site:bloomberg.com) (Cisco OR Arista OR Juniper OR "HPE" OR Broadcom OR "Palo Alto Networks" OR Fortinet OR Zscaler OR Cloudflare) (network OR networking OR acquisition OR earnings)'
+
+  # --- Emerging vendors (Kamden's list). Quoted names avoid generic-word matches. ---
+  - id: emerging-vendors-a
+    q: '("Meter Networks" OR "Meter Inc" OR "Nile Secure" OR "Nile Access" OR "Cato Networks" OR Aryaka OR Alkira OR Celona)'
+  - id: emerging-vendors-b
+    q: '("NetBox Labs" OR Arrcus OR "Aria Networks" OR "Upscale AI" OR Megaport OR "Equinix Fabric" OR "Equinix" networking) (launches OR raises OR funding OR acquires OR announces OR unveils)'
+  - id: emerging-vendor-sites
+    q: 'site:meter.com OR site:nilesecure.com OR site:catonetworks.com OR site:aryaka.com OR site:alkira.com OR site:celona.io OR site:netboxlabs.com OR site:arrcus.com OR site:upscale.ai'
+    ot_native: true
+
+  # --- Sites with no usable RSS ---
+  - id: vendor-sites
+    q: 'site:arista.com OR site:ciena.com OR site:nokia.com OR site:broadcom.com OR site:extremenetworks.com OR site:zscaler.com OR site:netskope.com OR site:infoblox.com'
+  - id: sdxcentral
+    q: 'site:sdxcentral.com'
+    ot_native: true
+  - id: gov-sites
+    q: '(site:fcc.gov OR site:ntia.gov OR site:standards.ieee.org OR site:wi-fi.org) (spectrum OR Wi-Fi OR broadband OR standard OR network)'
+    ot_native: true

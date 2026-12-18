@@ -1,0 +1,94 @@
+# Source trust: used only to pick WHICH link a grouped story gets. Never blocks a story.
+# Matching by domain incl. subdomains. Unlisted = standard.
+
+high:
+  # Government, regulators, standards bodies
+  - gov
+  - mil
+  - europa.eu
+  - gov.uk
+  - ieee.org
+  - ietf.org
+  - wi-fi.org
+  - mef.net
+  - ultraethernet.org
+  # Analysts (original market data)
+  - delloro.com
+  - 650group.com
+  - idc.com
+  - gartner.com
+  - omdia.tech.informa.com
+  - srgresearch.com
+  # Networking trade press
+  - networkworld.com
+  - sdxcentral.com
+  - fierce-network.com
+  - lightreading.com
+  - packetpushers.net
+  - networkcomputing.com
+  - datacenterdynamics.com
+  - nextplatform.com
+  - theregister.com
+  - techtarget.com
+  - crn.com
+  - siliconangle.com
+  - convergedigest.com
+  - telecomtv.com
+  # Security press
+  - darkreading.com
+  - securityweek.com
+  - bleepingcomputer.com
+  - therecord.media
+  - cyberscoop.com
+  - helpnetsecurity.com
+  - arstechnica.com
+  # Original research
+  - talosintelligence.com
+  - unit42.paloaltonetworks.com
+  - mandiant.com
+  - thousandeyes.com
+  - kentik.com
+  - blog.cloudflare.com
+  # Major news organizations
+  - reuters.com
+  - bloomberg.com
+  - apnews.com
+  - wsj.com
+  - ft.com
+  - cnbc.com
+  - axios.com
+  - nytimes.com
+
+low:
+  # Aggregators, AI rewrites, link shorteners, SEO and finance-spam sites
+  # (carried over from OT Wire)
+  - wisevoter.com
+  - mlq.ai
+  - digg.com
+  - t.co
+  - howl.link
+  - newsbytesapp.com
+  - ceoeconomy.com
+  - finance.yahoo.com
+  - finance.biggo.com
+  - quiverquant.com
+  - simplywall.st
+  - admiralmarkets.com
+  - news.lavx.hu
+  - einpresswire.com
+  - pressreleasehub.pa.media
+  - techtimes.com
+  - cybersecuritynews.com
+  - gbhackers.com
+  - tech-insider.org
+  # Finance spam common on networking-stock news
+  - marketbeat.com
+  - americanbankingnews.com
+  - tickerreport.com
+  - etfdailynews.com
+  - defenseworld.net
+  - thelincolnianonline.com
+  - zolmax.com
+  - investing.com
+  - stocktitan.net
+  - msn.com

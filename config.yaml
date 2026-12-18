@@ -1,0 +1,80 @@
+# Uplink pipeline settings. Edit freely; no code changes needed.
+
+site:
+  title: Uplink
+  description: The enterprise networking news wire
+  # Public URL of the site (used in feed.xml). Change after enabling Pages.
+  url: https://networking.news/
+  # "Day" boundary for daily caps and the weekly review.
+  timezone: America/New_York
+
+editor:
+  model: claude-haiku-5-5
+  batch_size: 20            # items per API call
+  max_items_per_run: 150    # safety valve on spend; extras wait for next run
+  max_tokens: 4000
+
+publishing:
+  threshold: 6              # publish items scoring >= this (was 7 until Oct 29)
+  daily_cap: 15             # brief: 5-15 stories a day
+  vendor_daily_cap: 3       # max stories per vendor/org per day
+  feed_max_items: 500       # items kept in feed.json / feed.xml
+  images: true              # look up each story's share image (og:image) for the card layout
+  image_lookups_per_run: 60 # new image lookups per run (results are cached per story)
+  max_age_hours: 48         # ignore items older than this (prevents backfill floods)
+  group_window_hours: 72    # how far back to look when merging coverage of the same event
+  # Preference order when picking the link for a grouped story.
+  source_type_priority: [gov, research, media, vendor]
+
+prefilter:
+  # Applied to sources NOT marked ot_native and to all Google News results.
+  include:
+    - '\b(SD-?WAN|SASE|SSE|ZTNA|zero[- ]trust network\w*|secure access service edge)\b'
+    - '\b(Wi-?Fi ?[678]|802\.11\w*|802\.3\w*|WLAN|access points?|6 ?GHz)\b'
+    - '\b(Ethernet|InfiniBand|NVLink|Ultra Ethernet|UEC|RoCE|400G|800G|1\.6T|3\.2T|co-packaged optics|optical (transceiver|module|interconnect)s?|optics)\b'
+    - '\b(data center|datacenter|AI) (networking|network|fabric|switch\w*|interconnect)\b'
+    - '\b(switch(es|ing)?|router|routers|routing|firewall\w*|load balancer\w*)\b.{0,60}\b(enterprise|data center|campus|branch|carrier|cloud|launch\w*|unveil\w*|vulnerab\w*|exploit\w*|zero-day|CVE)\b'
+    - '\b(network (security|automation|observability|monitoring|access control|outage|infrastructure|operations|as a service|management)|NetDevOps|NetSecOps|AIOps|NaaS)\b'
+    - '\b(BGP|DNS|DDI|IPv6|MPLS|VXLAN|EVPN|SRv6|segment routing|DDoS)\b'
+    - '\b(private (5G|LTE|wireless)|CBRS|spectrum|FCC|NTIA|BEAD)\b'
+    - '\b(multicloud|multi-cloud|cloud) (networking|network|connectivity|interconnect)\b'
+    - '\b(Cisco|Arista|Juniper|HPE (Aruba|Networking)|Aruba|Extreme Networks|Fortinet|FortiGate|FortiOS|Palo Alto Networks|PAN-OS|Zscaler|Netskope|Cato Networks|Versa Networks|Aviatrix|Infoblox|Megaport|Ciena|Spectrum-X|Tomahawk|Jericho|Cumulus|Meraki|ThousandEyes|Kentik|Gigamon|NetScout|SonicWall|Ivanti|Citrix NetScaler|F5|Mist|Itential|Forward Networks|Graphiphy|Nile|Celona|Alkira|Prosimo|Equinix|Lumen|Colt|Meter|Nile|Aryaka|NetBox|Arrcus|Aria Networks|Upscale AI)\b'
+    - "\\b(Dell'Oro|650 Group|IDC|Gartner|Omdia|Synergy Research)\\b.{0,80}\\b(Ethernet|switch\\w*|WLAN|Wi-?Fi|SD-WAN|SASE|router|network\\w*|firewall|optics)\\b"
+  exclude:
+    # consumer and home networking
+    - '\b(home|mesh|gaming|travel) (router|Wi-?Fi|network)s?\b'
+    - '\b(Eero|Orbi|Nest Wifi|TP-Link Deco|Netgear Nighthawk|best (router|routers|VPN|VPNs))\b'
+    - '\b(discount|Black Friday deals?|Black Friday|Cyber Monday|% off|review:|hands-on)\b'
+    # telecom retail plans
+    - '\b(unlimited (data|plan)|prepaid|phone plan|data plan|iPhone|Galaxy S\d+|Pixel \d+|streaming bundle)\b'
+    # social / professional networking
+    - '\b(networking (event|events|mixer|breakfast|luncheon|night|tips)|LinkedIn networking|professional networking|social network\w*|social media)\b'
+    # crypto "network"
+    - '\b(crypto\w*|bitcoin|ethereum|solana|blockchain|token|tokens|mainnet|testnet|layer[- ]?[12]|DeFi|web3|airdrop|Pi Network|Helium)\b'
+    # TV/broadcast networks and sports
+    - '\b(TV network|cable network|broadcast network|ESPN|NFL|NBA|NHL|MLB)\b'
+    # finance spam
+    - '\b(shares (rose|rise|fell|fall|jump\w*|drop\w*|climb\w*|surg\w*|slid\w*|tumbl\w*|soar\w*|gain\w*|up|down|today)|stocks?|NASDAQ:|NYSE:|ASX:|price target|holdings in|Form (144|4|425|8-K)|SEC filing|premarket|52-week|buy(ing)? (rating|zone|button)|worth buying|Zacks|Motley Fool)\b'
+    # chip export politics (not networking)
+    - '\b(kill switch|chip smuggling|export (controls?|licen[cs]es?)|H200|H20)\b'
+
+health:
+  failing_after_hours: 24   # open a GitHub issue after a feed fails this long
+  issue_label: feed-health
+
+review:
+  issue_label: weekly-review
+  near_miss_scores: [5, 6]
+  max_near_misses: 60
+
+state:
+  seen_retention_days: 30
+  decisions_retention_days: 21
+
+social:
+  # Daily LinkedIn drafts written to Notion (pipeline/social.py, style in social-style.md)
+  model: claude-sonnet-5-5
+  style_file: social-style.md
+  max_per_run: 30
+  notion_data_source_id: TODO   # new "Network Wire Social Posts" database
+  notion_version: "2025-09-03"

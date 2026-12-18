@@ -1,0 +1,30 @@
+# Remove a story from the feed. Takes effect on the next run. Case-insensitive.
+urls: []
+domains:
+  - tech-insider.org      # low-quality rewrite site (from OT Wire)
+  - marketbeat.com        # automated stock-holding spam
+  - americanbankingnews.com
+  - tickerreport.com
+  - etfdailynews.com
+  - defenseworld.net
+  - stocktitan.net        # SEC-filing rewrites
+  - tradingview.com
+  - simplywall.st
+  - kalkine.com.au
+  - kalkinemedia.com
+  - tikr.com
+  - trefis.com
+  - scanx.trade
+  - thebull.com.au
+  - fool.com.au
+  - quantisnow.com
+  - community.broadcom.com
+  - community.infoblox.com
+title_patterns:
+  - '^DOC-\d+'                   # raw FCC document files
+  - '\bSTATEMENT OF (CHAIRMAN|COMMISSIONER)\b'   # FCC commissioner statements (the decision itself is covered)
+  - '\.(pdf|txt)$'
+  - '^- '                         # untitled Google News hits ("- Zscaler")
+  - '\bwebinar\b'
+  - '\bnamed a (leader|visionary|challenger)\b'
+  - '\bmarket (size|share), (trends|growth|forecast)\b.*\b20(3\d|4\d)\b'   # SEO "market report" spam

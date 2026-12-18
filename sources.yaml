@@ -1,0 +1,93 @@
+# Uplink: direct RSS/Atom sources.
+# Fields as in OT Wire: id, name, url, type (gov|research|media|vendor), org,
+# ot_native (true = skip the keyword prefilter; name kept so no code change), enabled.
+# Run `python scripts/check_feeds.py` after editing.
+
+sources:
+  # ---------------- Media (networking-native: skip prefilter) ----------------
+  - {id: network-world, name: Network World, url: "https://www.networkworld.com/feed/", type: media, ot_native: true}
+  - {id: sdxcentral, name: SDxCentral, url: "https://www.sdxcentral.com/feed/", enabled: false, type: media, ot_native: true}   # Cloudflare bot wall; covered by site-media query
+  - {id: fierce-network, name: Fierce Network, url: "https://www.fierce-network.com/rss/xml", type: media}
+  - {id: light-reading, name: Light Reading, url: "https://www.lightreading.com/rss.xml", type: media}
+  - {id: packet-pushers, name: Packet Pushers, url: "https://packetpushers.net/feed/", type: media}   # prefiltered: mostly podcasts
+  - {id: network-computing, name: Network Computing, url: "https://www.networkcomputing.com/rss.xml", enabled: false, type: media, ot_native: true}   # merged into TechTarget, feed gone
+  # ---------------- Media (broad: prefiltered) ----------------
+  - {id: the-register, name: The Register, url: "https://www.theregister.com/headlines.atom", type: media}
+  - {id: dcd, name: Data Center Dynamics, url: "https://www.datacenterdynamics.com/en/rss/", type: media}
+  - {id: next-platform, name: The Next Platform, url: "https://www.nextplatform.com/feed/", type: media}
+  - {id: dark-reading, name: Dark Reading, url: "https://www.darkreading.com/rss.xml", type: media}
+  - {id: securityweek, name: SecurityWeek, url: "https://www.securityweek.com/feed/", type: media}
+  - {id: bleepingcomputer, name: BleepingComputer, url: "https://www.bleepingcomputer.com/feed/", type: media}
+
+  # ---------------- Analysts ----------------
+  - {id: delloro, name: Dell'Oro Group, url: "https://www.delloro.com/feed/", type: research, ot_native: true}
+  - {id: 650group, name: 650 Group, url: "https://650group.com/feed/", type: research, ot_native: true}
+
+  # ---------------- Standards and government ----------------
+  - {id: ietf-blog, name: IETF, url: "https://www.ietf.org/blog/feed/", type: gov, ot_native: true}
+  - {id: mef, name: MEF (Mplify), url: "https://www.mplify.net/feed/", type: gov, ot_native: true}
+  - {id: uec, name: Ultra Ethernet Consortium, url: "https://ultraethernet.org/feed/", type: gov, ot_native: true}
+  - {id: fcc-headlines, name: FCC, url: "https://www.fcc.gov/news-events/headlines.xml", enabled: false, type: gov}   # 403 to bots; covered by standards-policy and gov-sites queries
+  - {id: ntia, name: NTIA, url: "https://www.ntia.gov/rss.xml", type: gov}
+  - {id: cisa-advisories, name: CISA, url: "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml", type: gov}
+  - {id: cisa-alerts, name: CISA, url: "https://www.cisa.gov/cybersecurity-advisories/alerts.xml", type: gov}
+
+  # ---------------- Vendors (vendor tier, capped 3/day per org) ----------------
+  - {id: cisco, name: Cisco, url: "https://newsroom.cisco.com/c/services/i/servlets/newsroom/rssfeed.json?feed=all", type: vendor, ot_native: true}
+  - {id: arista, name: Arista, url: "https://www.arista.com/en/company/news/press-release?format=feed&type=rss", enabled: false, type: vendor, ot_native: true}   # feed unparseable; covered by vendor-sites query
+  - {id: cloudflare-blog, name: Cloudflare, url: "https://blog.cloudflare.com/rss/", type: vendor}
+  - {id: nvidia-news, name: NVIDIA, url: "https://nvidianews.nvidia.com/releases.xml", type: vendor}
+  - {id: broadcom-ir, name: Broadcom, url: "https://investors.broadcom.com/rss/news-releases.xml", enabled: false, type: vendor}   # 403 to bots; covered by vendor-sites query
+  - {id: fortinet-press, name: Fortinet, url: "https://feeds.fortinet.com/fortinet/news", type: vendor}
+  - {id: nokia, name: Nokia, url: "https://www.nokia.com/about-us/newsroom/rss/", enabled: false, type: vendor}   # 403 to bots; covered by vendor-sites query
+  - {id: ciena, name: Ciena, url: "https://www.ciena.com/about/newsroom/rss", enabled: false, type: vendor, ot_native: true}   # 403 to bots; covered by vendor-sites query
+  - {id: hpe, name: HPE, url: "https://www.hpe.com/us/en/newsroom/rss.xml", type: vendor}
+  - {id: megaport-blog, name: Megaport, url: "https://www.megaport.com/blog/index.xml", type: vendor, ot_native: true}
+  - {id: juniper, name: HPE Juniper Networking, org: HPE, url: "https://newsroom.juniper.net/rss", enabled: false, type: vendor, ot_native: true}   # redirects to hpe.com and times out; HPE feed covers it
+
+# Google News publishers -> type/org (default media).
+domains:
+  fcc.gov:               {type: gov, org: FCC}
+  ntia.gov:              {type: gov, org: NTIA}
+  cisa.gov:              {type: gov, org: CISA}
+  ieee.org:              {type: gov, org: IEEE}
+  ietf.org:              {type: gov, org: IETF}
+  wi-fi.org:             {type: gov, org: Wi-Fi Alliance}
+  mef.net:               {type: gov, org: MEF}
+  ultraethernet.org:     {type: gov, org: Ultra Ethernet Consortium}
+  delloro.com:           {type: research, org: Dell'Oro Group}
+  650group.com:          {type: research, org: 650 Group}
+  idc.com:               {type: research, org: IDC}
+  gartner.com:           {type: research, org: Gartner}
+  thousandeyes.com:      {type: research, org: Cisco}
+  cisco.com:             {type: vendor, org: Cisco}
+  hpe.com:               {type: vendor, org: HPE}
+  juniper.net:           {type: vendor, org: HPE}
+  arista.com:            {type: vendor, org: Arista}
+  extremenetworks.com:   {type: vendor, org: Extreme Networks}
+  fortinet.com:          {type: vendor, org: Fortinet}
+  paloaltonetworks.com:  {type: vendor, org: Palo Alto Networks}
+  zscaler.com:           {type: vendor, org: Zscaler}
+  cloudflare.com:        {type: vendor, org: Cloudflare}
+  netskope.com:          {type: vendor, org: Netskope}
+  catonetworks.com:      {type: vendor, org: Cato Networks}
+  nokia.com:             {type: vendor, org: Nokia}
+  ciena.com:             {type: vendor, org: Ciena}
+  broadcom.com:          {type: vendor, org: Broadcom}
+  nvidia.com:            {type: vendor, org: NVIDIA}
+  infoblox.com:          {type: vendor, org: Infoblox}
+  megaport.com:          {type: vendor, org: Megaport}
+  equinix.com:           {type: vendor, org: Equinix}
+  meter.com:             {type: vendor, org: Meter}
+  nilesecure.com:        {type: vendor, org: Nile}
+  aryaka.com:            {type: vendor, org: Aryaka}
+  alkira.com:            {type: vendor, org: Alkira}
+  celona.io:             {type: vendor, org: Celona}
+  netboxlabs.com:        {type: vendor, org: NetBox Labs}
+  arrcus.com:            {type: vendor, org: Arrcus}
+  upscale.ai:            {type: vendor, org: Upscale AI}
+  mplify.net:            {type: gov, org: MEF (Mplify)}
+  prnewswire.com:        {type: vendor}
+  businesswire.com:      {type: vendor}
+  globenewswire.com:     {type: vendor}
+  accessnewswire.com:    {type: vendor}
