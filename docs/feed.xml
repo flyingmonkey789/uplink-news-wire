@@ -24,6 +24,14 @@
       <description>The FCC is advancing a planned 2028 auction of the lower 7 GHz band, a spectrum decision that matters for future 5G and 6G capacity planning. (Source: National Telecommunications and Information Administration (.gov))</description>
     </item>
     <item>
+      <title>Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December</title>
+      <link>https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html</link>
+      <guid isPermaLink="true">https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html</guid>
+      <pubDate>Fri, 18 Dec 2026 01:43:29 +0000</pubDate>
+      <category>Security</category>
+      <description> (Source: CSO Online)</description>
+    </item>
+    <item>
       <title>Cisco inferno: 10.0-rated firewall flaw already under attack</title>
       <link>https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</link>
       <guid isPermaLink="true">https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</guid>
@@ -48,12 +56,12 @@
       <description>The FCC established a light licensing framework for spectrum sharing, a policy shift that could ease access to shared bands for enterprise and private wireless users. (Source: Federal Communications Commission (.gov))</description>
     </item>
     <item>
-      <title>Palo Alto Networks acquiring Israeli startup Clutch Security</title>
-      <link>https://en.globes.co.il/en/article-palo-alto-networks-1001568060</link>
-      <guid isPermaLink="true">https://en.globes.co.il/en/article-palo-alto-networks-1001568060</guid>
+      <title>Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</title>
+      <link>https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/</link>
+      <guid isPermaLink="true">https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/</guid>
       <pubDate>Thu, 17 Dec 2026 16:07:53 +0000</pubDate>
       <category>Markets</category>
-      <description>Palo Alto Networks agreed to acquire Israeli startup Clutch Security, adding AI identity security capabilities; reported value is about $500 million. (Source: Globes - Israel Business News)</description>
+      <description>Palo Alto Networks agreed to acquire Israeli startup Clutch Security, adding AI identity security capabilities; reported value is about $500 million. (Source: SecurityWeek)</description>
     </item>
     <item>
       <title>Ciena Guides to $8.6 Billion in FY2027 as AI Network Demand Moves from the Datacenter Fabric to the Optical Layer Between Sites</title>

@@ -20,6 +20,16 @@
     "image": ""
   },
   {
+    "url": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html",
+    "published": "2026-12-18T01:43:29Z",
+    "category": "Security",
+    "source": "CSO Online",
+    "sector": "Network Security",
+    "title": "Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December",
+    "summary": "",
+    "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4242420-0-19757000-1793302310-shutterstock_180216653.jpg?quality=50&strip=all&w=1024"
+  },
+  {
     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
     "published": "2026-12-17T23:32:20Z",
     "category": "Security",
@@ -50,12 +60,12 @@
     "image": ""
   },
   {
-    "url": "https://en.globes.co.il/en/article-palo-alto-networks-1001568060",
+    "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
     "published": "2026-12-17T16:07:53Z",
     "category": "Markets",
-    "source": "Globes - Israel Business News",
+    "source": "SecurityWeek",
     "sector": "Network Security",
-    "title": "Palo Alto Networks acquiring Israeli startup Clutch Security",
+    "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
     "summary": "Palo Alto Networks agreed to acquire Israeli startup Clutch Security, adding AI identity security capabilities; reported value is about $500 million.",
     "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1772124427/direct/66c13a14-45c4-4912-8ddf-c20ece15d1ed_%D7%A4%D7%90%D7%9C%D7%95_%D7%90%D7%9C%D7%98%D7%95_j9tv9m.jpg"
   },
