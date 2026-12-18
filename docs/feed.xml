@@ -6,7 +6,31 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 09:16:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:00:56 +0000</lastBuildDate>
+    <item>
+      <title>TP-Link Systems rebrands as Arqorem as FCC blocks new Wi-Fi 8 routers</title>
+      <link>https://news.lavx.hu/article/tp-link-systems-rebrands-as-arqorem-as-fcc-blocks-new-wi-fi-8-routers</link>
+      <guid isPermaLink="true">https://news.lavx.hu/article/tp-link-systems-rebrands-as-arqorem-as-fcc-blocks-new-wi-fi-8-routers</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:56 +0000</pubDate>
+      <category>Policy</category>
+      <description>FCC action reportedly blocks new Wi-Fi 8 routers from a rebranded TP-Link entity, affecting enterprise equipment availability. (Source: news.lavx.hu)</description>
+    </item>
+    <item>
+      <title>Observing BGP during an RPKI outage</title>
+      <link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
+      <guid isPermaLink="true">https://blog.cloudflare.com/bgp-during-rpki-outage/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:45:08 +0000</pubDate>
+      <category>Security</category>
+      <description>Cloudflare analyzes how a November RPKI trust anchor renewal outage disrupted BGP routing and proposes operator mitigations. (Source: Cloudflare)</description>
+    </item>
+    <item>
+      <title>Operating AI Factories at Scale: Open Ethernet Fabrics with Dell Enterprise SONiC and Dell Fabric Manager</title>
+      <link>https://www.broadcom.com/video/6409853126112</link>
+      <guid isPermaLink="true">https://www.broadcom.com/video/6409853126112</guid>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>Broadcom and Dell detail open Ethernet fabric operations for AI factories using Dell Enterprise SONiC and Dell Fabric Manager. (Source: Broadcom)</description>
+    </item>
     <item>
       <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
       <link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
