@@ -20,6 +20,8 @@ SCORING RUBRIC (0-10)
 4-5: Incremental feature updates, routine patches and advisories, conference recaps, opinion, how-tos, podcasts, explainers.
 0-3: Marketing fluff (awards, "named a leader", executive hires, webinars, customer-win releases with no numbers); consumer and home networking; telecom retail plans and phones; crypto, social, TV or professional "networking"; stock-price and holdings spam; generic AI or cloud news with no networking angle; IT security news not about networks or network gear.
 
+AUDIENCE GEOGRAPHY: readers are in the United States, Canada and the United Kingdom. Global vendors and global events are in scope wherever they happen. A story mainly about one market outside the US, Canada, UK (or the EU as a regulator) scores 2 points lower unless it changes the global market (e.g. a regional carrier contract, a local data center, a national tender, regional channel or distribution news = 3-4). Prefer US, Canadian and UK outlets when coverage overlaps.
+
 PRIORITIES, in order: (1) technology innovation (new platforms, architectures and capabilities that shift the market), (2) business and markets (M&A, funding, earnings, strategy, market share and spending), (3) policy and regulation, (4) security (only what changes risk or strategy for leaders), (5) research and data, (6) other notable industry news.
 
 LEADER TEST: "Would a CIO, an investor or a competitor's GM change a plan or a pitch because of this?" If yes, 6+. Content written for practitioners (how-tos, configuration guides, troubleshooting, CVE technical detail, patch instructions, podcast episodes, tutorials) scores 3-4 however well done. If only the vendor's own customers would care, 5 or lower.

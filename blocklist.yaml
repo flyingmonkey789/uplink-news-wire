@@ -15,6 +15,42 @@ domains:
   - tickerreport.com
   - etfdailynews.com
   - defenseworld.net
+  # Regional outlets outside the US/Canada/UK audience (Kamden, Dec 18). Country
+  # domains block every site under them; global stories still arrive via
+  # US/UK/Canadian outlets.
+  - my                    # Malaysia
+  - ec                    # Ecuador
+  - id                    # Indonesia
+  - ph                    # Philippines
+  - pk                    # Pakistan
+  - ng                    # Nigeria
+  - br                    # Brazil
+  - ar                    # Argentina
+  - mx                    # Mexico
+  - cl                    # Chile
+  - pe                    # Peru
+  - vn                    # Vietnam
+  - th                    # Thailand
+  - tr                    # Turkey
+  - ru                    # Russia
+  - cn                    # China
+  - in                    # India
+  - co.za                 # South Africa
+  - themalaysianreserve.com
+  - neoteo.com
+  - indiatimes.com        # Economic Times / ET Telecom
+  - telecomlead.com
+  - telecomtalk.info
+  - trak.in
+  - ad-hoc-news.de
+  - urdupoint.com
+  - demokratis.co.id
+  - karlobag.eu
+  - reporteri.net
+  - limapagi.id
+  - observatorioblockchain.com
+  - beritajejaring.co.id
+  - gadget.qoo10.co.id
   - stocktitan.net        # SEC-filing rewrites
   - tradingview.com
   - simplywall.st

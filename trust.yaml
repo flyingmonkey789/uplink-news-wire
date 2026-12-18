@@ -34,6 +34,13 @@ high:
   - siliconangle.com
   - convergedigest.com
   - telecomtv.com
+  # Canadian and UK trade press (preferred audience)
+  - itworldcanada.com
+  - computerweekly.com
+  - computing.co.uk
+  - techradar.com
+  - bbc.co.uk
+  - theglobeandmail.com
   # Security press
   - darkreading.com
   - securityweek.com
