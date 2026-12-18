@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "published": "2026-12-18T09:16:32Z",
+    "category": "Security",
+    "source": "BleepingComputer",
+    "sector": "Network Security",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "summary": "SonicWall warned customers that attackers are exploiting a critical authentication bypass in its SMA1000 appliances, patched days earlier. Remote access gateways are a high-value target for enterprises.",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg"
+  },
+  {
     "url": "https://www.ntia.gov/press-release/2026/ntia-designates-275-megahertz-7-ghz-spectrum-full-power-commercial-licensed-use-delivering-president",
     "published": "2026-12-18T03:05:55Z",
     "category": "Policy",

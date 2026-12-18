@@ -6,7 +6,15 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 03:05:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:16:32 +0000</lastBuildDate>
+    <item>
+      <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:16:32 +0000</pubDate>
+      <category>Security</category>
+      <description>SonicWall warned customers that attackers are exploiting a critical authentication bypass in its SMA1000 appliances, patched days earlier. Remote access gateways are a high-value target for enterprises. (Source: BleepingComputer)</description>
+    </item>
     <item>
       <title>NTIA Designates 275 Megahertz of 7 GHz Spectrum for Full-Power Commercial Licensed Use, Delivering on President Trump’s Directive to Win the 6G Race</title>
       <link>https://www.ntia.gov/press-release/2026/ntia-designates-275-megahertz-7-ghz-spectrum-full-power-commercial-licensed-use-delivering-president</link>
