@@ -673,6 +673,63 @@
   .rss-btn { color: #fff; }
   .cvss { color: #fff; }
   @media (prefers-reduced-motion: reduce) { .live::before { animation: none; } }
+
+  /* ---------- Editorial refinement pass ---------- */
+  /* empty modules take no space */
+  .grid6:empty, .lst[hidden] { display: none; }
+  .cats.solo { grid-template-columns: minmax(0, 1fr); }
+  .cats.solo .cat ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 1080px) { .cats.solo .cat ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .cats.solo .cat ul { grid-template-columns: minmax(0, 1fr); } }
+
+  /* headlines: one weight, balanced breaks, no mid-word hyphen orphans */
+  .st .t, .crow .t, .lst .t { font-weight: 600; hyphens: manual; }
+  .lead-m .t { font-size: 32px; line-height: 1.14; letter-spacing: -.028em; text-wrap: balance; }
+  .lead-l .t { font-size: 18px; line-height: 1.28; text-wrap: balance; }
+  .grid6 .st .t { text-wrap: balance; }
+  .st .s { text-wrap: pretty; }
+  .lead-m .s { max-width: 62ch; }
+  .sec-h { font-size: 22px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 20px; }
+
+  /* one metadata pattern everywhere: date (ink) · publisher (muted) */
+  .st .m, .crow .m, .lst .lm { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 0; font-size: 13px; font-weight: 400; color: var(--muted); }
+  .crow .m, .lst .lm { font-size: 12.5px; }
+  .st .m time, .crow .m time, .lst .lm time { font-weight: 600; color: var(--ink-2); }
+  .m .src::before, .lm .src::before { content: "·"; margin: 0 7px; color: var(--muted); }
+  .lst .lm { align-items: center; }
+  .lst .dot { margin-right: 8px; }
+  .lst .lm .dot + time { margin-left: 0; }
+  .lst a { gap: 5px; padding: 15px 20px; }
+  .lst h2 { padding: 15px 20px 13px; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
+
+  /* image placeholders: a quiet tint with the publisher's name, no stock icon */
+  .im { background: color-mix(in srgb, var(--fb) 16%, #fff); }
+  .im .pl i { position: static; font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: color-mix(in srgb, var(--fb) 55%, #1D1D1F); opacity: .85; padding: 0 16px; text-align: center; }
+  .lead-m .im .pl i { font-size: 20px; }
+  .crow .im .pl i { display: none; }
+
+  /* buttons: same outline, real hover/active states, comfortable targets */
+  .fp-btns .mini-btn, .ff-btns .mini-btn { height: 38px; padding: 0 16px; font-size: 13.5px; transition: background .15s, color .15s; }
+  .mini-btn:hover, .how-btn:hover { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
+  .mini-btn:active, .how-btn:active { background: #000 !important; }
+  .ff-cats a { transition: border-color .15s, color .15s; }
+
+  /* rhythm between bands */
+  .fp-rule { margin: 20px 0 32px; }
+  .grid6 { margin-top: 48px; padding-top: 40px; }
+  .cats { margin-top: 48px; padding-top: 36px; }
+  .cat + .cat { margin-top: 40px; padding-top: 32px; }
+
+  @media (max-width: 640px) {
+    .fp { padding: 0 20px; }
+    .fp-top { padding-top: 28px; gap: 14px; }
+    .fp-name { font-size: 36px; }
+    .fp-btns .mini-btn, .ff-btns .mini-btn { height: 44px; }
+    .lead-m .t { font-size: 26px; }
+    .lead-l .t { font-size: 19px; }
+    .crow { grid-template-columns: 104px minmax(0, 1fr); }
+    .cats { margin-top: 36px; padding-top: 28px; }
+  }
 </style>
 </head>
 <body>
@@ -789,21 +846,31 @@ const color = (n) => (CATEGORIES.find((c) => c.name === n) || {}).color || "#5F6
 const ink = (n) => (CATEGORIES.find((c) => c.name === n) || {}).ink || "#fff";
 const fmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" });
 const short = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" });
-const PULSE = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>';
+// Publisher names as Google News gives them can be long ("IDC | Trusted Tech
+// Intelligence", "Federal Communications Commission (.gov)"): show the masthead name.
+const SOURCE_NAMES = { "Federal Communications Commission": "FCC", "National Telecommunications and Information Administration": "NTIA", "marketscreener.com": "MarketScreener" };
+// Keep "10.0-rated" or "5G-ready" on one line: a hyphen after a digit is non-breaking.
+const hl = (t) => esc(t).replace(/(\d)-(?=\w)/g, "$1\u2011");
+const src = (s) => {
+  let n = String(s ?? "").replace(/\s*\((?:\.gov|\.org|\.com)\)\s*$/i, "").split(" | ")[0];
+  const dash = n.split(" - ");
+  if (dash.length > 1 && dash[0].length >= 3) n = dash[0];
+  return SOURCE_NAMES[n.trim()] || n.trim();
+};
 
-const img = (d) => `<span class="im" style="--fb:${color(d.category)}"><span class="pl">${PULSE}<i>${esc(d.source)}</i></span>${d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</span>`;
+const img = (d) => `<span class="im" style="--fb:${color(d.category)}"><span class="pl"><i>${esc(src(d.source))}</i></span>${d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}</span>`;
 const link = (d) => `href="${esc(d.url)}" target="_blank" rel="noopener"`;
 
 const story = (d) => `<a class="st" ${link(d)}>${img(d)}
   <span class="tag" style="background:${color(d.category)};color:${ink(d.category)}">${esc(d.category)}</span>
-  <span class="t">${esc(d.title)}</span><span class="s">${esc(d.summary)}</span>
-  <span class="m"><time datetime="${esc(d.published)}">${fmt.format(new Date(d.published))}</time><span>${esc(d.source)}</span></span></a>`;
+  <span class="t">${hl(d.title)}</span><span class="s">${esc(d.summary)}</span>
+  <span class="m"><time datetime="${esc(d.published)}">${fmt.format(new Date(d.published))}</time><span class="src">${esc(src(d.source))}</span></span></a>`;
 
-const item = (d) => `<li><a ${link(d)}><span class="lm"><span class="dot" style="background:${color(d.category)}"></span><time datetime="${esc(d.published)}">${fmt.format(new Date(d.published))}</time></span>
-  <span class="t">${esc(d.title)}</span><span class="src">${esc(d.source)}</span></a></li>`;
+const item = (d) => `<li><a ${link(d)}><span class="lm"><span class="dot" style="background:${color(d.category)}"></span><time datetime="${esc(d.published)}">${short.format(new Date(d.published))}</time><span class="src">${esc(src(d.source))}</span></span>
+  <span class="t">${hl(d.title)}</span></a></li>`;
 
-const row = (d) => `<li><a class="crow" ${link(d)}>${img(d)}<span class="b"><span class="t">${esc(d.title)}</span>
-  <span class="m"><time datetime="${esc(d.published)}">${short.format(new Date(d.published))}</time> · ${esc(d.source)}</span></span></a></li>`;
+const row = (d) => `<li><a class="crow" ${link(d)}>${img(d)}<span class="b"><span class="t">${hl(d.title)}</span>
+  <span class="m"><time datetime="${esc(d.published)}">${short.format(new Date(d.published))}</time><span class="src">${esc(src(d.source))}</span></span></span></a></li>`;
 
 let items = [];
 
@@ -859,6 +926,8 @@ function render() {
     m.insertAdjacentHTML("beforeend", item(d));
   }
   if (m.offsetHeight > catH + 60 && m.children.length > 1) m.lastElementChild.remove();
+  m.closest("aside").hidden = !m.children.length;
+  document.querySelector(".cats").classList.toggle("solo", !m.children.length);
 }
 
 function renderWeek() {
