@@ -661,7 +661,7 @@
   .live { background: transparent; color: var(--bg); padding: 0; display: inline-flex; align-items: center; gap: 6px; }
   .live::before { content: ""; width: 7px; height: 7px; margin: 0; border-radius: 50%; background: var(--led); box-shadow: 0 0 6px #34C759; animation: ledpulse 2s ease-in-out infinite; }
   @keyframes ledpulse { 50% { opacity: .35; } }
-  .lst h2::before, .ms-h::before { width: 7px; height: 7px; border: 0; border-radius: 50% !important; background: var(--led); box-shadow: 0 0 6px #34C759; }
+  .lst h2::before, .ms-h::before, .sec-h::before { content: none !important; display: none !important; }
   .sec-h::before, .agent-mark, .ms-dot { border: 0; }
   .brand-mark, .mast-mark, .art-card, .art-count, .card-brut, .filter-box, .rss, .cd-img { box-shadow: none !important; }
   .art-card, .art-count, .card-brut, .filter-box, .rss { border: 1px solid var(--line); border-radius: 10px; }
