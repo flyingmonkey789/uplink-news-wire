@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Uplink</title>
+    <link>https://networking.news/</link>
+    <description>The enterprise networking news wire</description>
+    <language>en-us</language>
+    <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 03:05:55 +0000</lastBuildDate>
+    <item>
+      <title>FCC advances 7 GHz auction for 5G and 6G</title>
+      <link>https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g</link>
+      <guid isPermaLink="true">https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g</guid>
+      <pubDate>Fri, 18 Dec 2026 03:05:55 +0000</pubDate>
+      <category>Standards &amp; Policy</category>
+      <description>The FCC is advancing a planned 2028 auction of the lower 7 GHz band, a spectrum decision that matters for future 5G and 6G capacity planning. (Source: Fierce Network)</description>
+    </item>
+    <item>
+      <title>FCC OKs Rocket Lab’s $8B acquisition of Iridium</title>
+      <link>https://www.fierce-network.com/wireless/fcc-oks-rocket-labs-8b-acquisition-iridium</link>
+      <guid isPermaLink="true">https://www.fierce-network.com/wireless/fcc-oks-rocket-labs-8b-acquisition-iridium</guid>
+      <pubDate>Fri, 18 Dec 2026 03:05:55 +0000</pubDate>
+      <category>Standards &amp; Policy</category>
+      <description>The FCC approved Rocket Lab's $8 billion acquisition of Iridium, including transfer of Iridium's L-band spectrum for direct-to-device services. (Source: Fierce Network)</description>
+    </item>
+    <item>
+      <title>Cisco and Fortinet flaws added to CISA’s KEV list</title>
+      <link>https://www.neoteo.com/en/cisa-flags-actively-exploited-cisco-and-fortinet-flaws</link>
+      <guid isPermaLink="true">https://www.neoteo.com/en/cisa-flags-actively-exploited-cisco-and-fortinet-flaws</guid>
+      <pubDate>Fri, 18 Dec 2026 02:59:33 +0000</pubDate>
+      <category>Security</category>
+      <description>CISA added Cisco and Fortinet network security flaws to its Known Exploited Vulnerabilities catalog, signaling active exploitation of perimeter gear. (Source: NeoTeo)</description>
+    </item>
+    <item>
+      <title>Cisco inferno: 10.0-rated firewall flaw already under attack</title>
+      <link>https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</link>
+      <guid isPermaLink="true">https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544</guid>
+      <pubDate>Thu, 17 Dec 2026 23:32:20 +0000</pubDate>
+      <category>Security</category>
+      <description>A maximum-severity Cisco Secure Firewall ASA and FTD VPN web server flaw is reportedly under active attack, putting enterprise perimeter firewalls at immediate risk. (Source: The Register)</description>
+    </item>
+    <item>
+      <title>Palo Alto Networks To Acquire Clutch Security To Secure AI Agent Identities</title>
+      <link>https://pulse2.com/palo-alto-networks-to-acquire-clutch-security-to-secure-ai-agent-identities/</link>
+      <guid isPermaLink="true">https://pulse2.com/palo-alto-networks-to-acquire-clutch-security-to-secure-ai-agent-identities/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:20:24 +0000</pubDate>
+      <category>Deals</category>
+      <description>Palo Alto Networks plans to acquire Clutch Security to discover and secure AI agent identities across enterprises. (Source: Pulse 2.0)</description>
+    </item>
+    <item>
+      <title>Cisco confirms attackers are actively exploiting a max-severity defect in firewalls</title>
+      <link>https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/</link>
+      <guid isPermaLink="true">https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:24:32 +0000</pubDate>
+      <category>Security</category>
+      <description>Cisco confirmed active exploitation of a maximum-severity flaw in its firewalls, raising urgency for network teams to patch. (Source: Cybersecurity Dive)</description>
+    </item>
+    <item>
+      <title>Warning: Critical Authentication Bypass Vulnerability in Fortinet FortiWeb exploited in the wild, Patch Immediately!</title>
+      <link>https://ccb.belgium.be/advisories/warning-critical-authentication-bypass-vulnerability-fortinet-fortiweb-exploited-wild</link>
+      <guid isPermaLink="true">https://ccb.belgium.be/advisories/warning-critical-authentication-bypass-vulnerability-fortinet-fortiweb-exploited-wild</guid>
+      <pubDate>Thu, 17 Dec 2026 17:11:41 +0000</pubDate>
+      <category>Security</category>
+      <description>Fortinet FortiWeb authentication bypass is reported exploited in the wild, and CCB Belgium urges immediate patching of this web application firewall. (Source: CCB Belgium)</description>
+    </item>
+    <item>
+      <title>FCC Establishes 'Light Licensing' Framework for Spectrum Sharing</title>
+      <link>https://www.fcc.gov/document/fcc-establishes-light-licensing-framework-spectrum-sharing</link>
+      <guid isPermaLink="true">https://www.fcc.gov/document/fcc-establishes-light-licensing-framework-spectrum-sharing</guid>
+      <pubDate>Thu, 17 Dec 2026 17:10:09 +0000</pubDate>
+      <category>Standards &amp; Policy</category>
+      <description>The FCC established a light licensing framework for spectrum sharing, a policy shift that could ease access to shared bands for enterprise and private wireless users. (Source: Federal Communications Commission (.gov))</description>
+    </item>
+    <item>
+      <title>FCC Launches Proceeding To Prepare 7 GHz Band For Auction</title>
+      <link>https://tvnewscheck.com/regulation/article/fcc-launches-proceeding-to-prepare-7-ghz-band-for-auction/</link>
+      <guid isPermaLink="true">https://tvnewscheck.com/regulation/article/fcc-launches-proceeding-to-prepare-7-ghz-band-for-auction/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:14:07 +0000</pubDate>
+      <category>Standards &amp; Policy</category>
+      <description>The FCC opened a proceeding to prepare the 7 GHz band for auction, a spectrum policy step with implications for private and carrier wireless planning. (Source: TV News Check)</description>
+    </item>
+    <item>
+      <title>Palo Alto Networks acquiring Israeli startup Clutch Security</title>
+      <link>https://en.globes.co.il/en/article-palo-alto-networks-1001568060</link>
+      <guid isPermaLink="true">https://en.globes.co.il/en/article-palo-alto-networks-1001568060</guid>
+      <pubDate>Thu, 17 Dec 2026 16:07:53 +0000</pubDate>
+      <category>Deals</category>
+      <description>Palo Alto Networks agreed to acquire Israeli startup Clutch Security, adding AI identity security capabilities; reported value is about $500 million. (Source: Globes - Israel Business News)</description>
+    </item>
+    <item>
+      <title>Ciena Guides to $8.6 Billion in FY2027 as AI Network Demand Moves from the Datacenter Fabric to the Optical Layer Between Sites</title>
+      <link>https://my.idc.com/getdoc.jsp?containerId=lcEUR155318826&amp;pageType=PRINTFRIENDLY</link>
+      <guid isPermaLink="true">https://my.idc.com/getdoc.jsp?containerId=lcEUR155318826&amp;pageType=PRINTFRIENDLY</guid>
+      <pubDate>Thu, 17 Dec 2026 16:04:13 +0000</pubDate>
+      <category>Deals</category>
+      <description>Ciena guided to $8.6 billion in fiscal 2027 revenue, citing AI network demand shifting to optical interconnect between sites. (Source: IDC | Trusted Tech Intelligence)</description>
+    </item>
+    <item>
+      <title>Rocket Lab wraps Iridium deal</title>
+      <link>https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal</link>
+      <guid isPermaLink="true">https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal</guid>
+      <pubDate>Thu, 17 Dec 2026 15:38:32 +0000</pubDate>
+      <category>Deals</category>
+      <description>Rocket Lab completed its acquisition of Iridium, including its global L-band spectrum rights, following FCC approval. (Source: Light Reading)</description>
+    </item>
+    <item>
+      <title>Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric</title>
+      <link>https://feeds.fortinet.com/~/977269745/0/fortinet/news~Fortinet-Introduces-FortiAgent-to-Unify-Network-and-Security-Operations-Across-the-Security-Fabric.html</link>
+      <guid isPermaLink="true">https://feeds.fortinet.com/~/977269745/0/fortinet/news~Fortinet-Introduces-FortiAgent-to-Unify-Network-and-Security-Operations-Across-the-Security-Fabric.html</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Products</category>
+      <description>Fortinet introduces FortiAgent, an AI workspace aimed at unifying network and security operations across its Security Fabric. (Source: Fortinet)</description>
+    </item>
+    <item>
+      <title>Palo Alto Networks plans Clutch Security acquisition</title>
+      <link>https://grafa.com/en/news/united-states/palo-alto-networks-acquires-clutch-security-ai-agents?utm_source=rss&amp;utm_medium=feed</link>
+      <guid isPermaLink="true">https://grafa.com/en/news/united-states/palo-alto-networks-acquires-clutch-security-ai-agents?utm_source=rss&amp;utm_medium=feed</guid>
+      <pubDate>Thu, 17 Dec 2026 13:09:00 +0000</pubDate>
+      <category>Deals</category>
+      <description>Palo Alto Networks plans to acquire Clutch Security, adding a security-operations technology company to its portfolio. (Source: grafa.com)</description>
+    </item>
+    <item>
+      <title>GeNopsys Technologies Announces Commercial Delivery of the World's First 800G Dynamic Optical Switching System for AI Networking</title>
+      <link>https://themalaysianreserve.com/2026/12/17/genopsys-technologies-announces-commercial-delivery-of-the-worlds-first-800g-dynamic-optical-switching-system-for-ai-networking-2/</link>
+      <guid isPermaLink="true">https://themalaysianreserve.com/2026/12/17/genopsys-technologies-announces-commercial-delivery-of-the-worlds-first-800g-dynamic-optical-switching-system-for-ai-networking-2/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:06:41 +0000</pubDate>
+      <category>Products</category>
+      <description>GeNopsys has begun commercial delivery of an 800G dynamic optical switching system aimed at AI networking fabrics. (Source: The Malaysian Reserve)</description>
+    </item>
+  </channel>
+</rss>
