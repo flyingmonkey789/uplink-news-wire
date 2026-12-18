@@ -22,7 +22,7 @@ from .fetch import fetch_all
 from .gnews import resolve
 from .images import add_images
 from .publish import write_feed_json, write_feed_xml
-from .util import (CATEGORIES, DATA, domain_matches, domain_of, iso, load_json, load_yaml,
+from .util import (CATEGORIES, CATEGORY_ALIASES, DATA, domain_matches, domain_of, iso, load_json, load_yaml,
                    local_day, log, normalize_url, now_utc, parse_iso, save_json, title_key,
                    url_key)
 
@@ -167,6 +167,8 @@ def main(argv=None) -> None:
     seen: dict = state.setdefault("seen", {})
     gcache: dict = state.setdefault("gnews_cache", {})
     stories: list = load_json(STORIES_PATH, [])
+    for s in stories:
+        s["category"] = CATEGORY_ALIASES.get(s.get("category"), s.get("category"))
     queries_cfg = load_yaml("queries.yaml")
     if args.as_of:
         day = datetime.strptime(args.as_of, "%Y-%m-%d").date()
@@ -367,7 +369,8 @@ def main(argv=None) -> None:
             continue
         nu = normalize_url(p["url"])
         existing = next((s for s in stories if normalize_url(s["url"]) == nu), None)
-        cat = p.get("category") if p.get("category") in CATEGORIES else "Research"
+        cat = CATEGORY_ALIASES.get(p.get("category"), p.get("category"))
+        cat = cat if cat in CATEGORIES else "Research"
         if existing:
             existing.update(pinned=True, title=p["title"], category=cat,
                             **({"summary": p["summary"]} if p.get("summary") else {}),

@@ -1,5 +1,5 @@
 # Force stories into the feed regardless of score, caps or age.
-# Required: url, title, category (Technology | Business & Markets | Policy & Regulation | Security | Research | Industry)
+# Required: url, title, category (Technology | Markets | Policy | Security | Research)
 # Optional: source (defaults to the domain), summary (written by the editor if
 #           omitted), published (ISO 8601, defaults to when it was added).
 # To unpin, delete the entry; the story stays in the feed unless also blocklisted.

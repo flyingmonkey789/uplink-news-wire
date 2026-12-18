@@ -52,7 +52,6 @@
     --tag-policy: #F4B400;
     --tag-security: #DB4437;
     --tag-research: #A142F4;
-    --tag-industry: #5F6368;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
     --grotesk: "Space Grotesk", var(--sans);
     --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -778,16 +777,15 @@ const FEED_URL = "feed.json";
 const RSS_URL = new URL("feed.xml", location.href).href;
 const CATEGORIES = [
   { name: "Technology",          color: "var(--tag-tech)",     ink: "#fff" },
-  { name: "Business & Markets",  color: "var(--tag-business)", ink: "#fff" },
-  { name: "Policy & Regulation", color: "var(--tag-policy)",   ink: "#1D1D1F" },
+  { name: "Markets",            color: "var(--tag-business)", ink: "#fff" },
+  { name: "Policy",              color: "var(--tag-policy)",   ink: "#1D1D1F" },
   { name: "Security",            color: "var(--tag-security)", ink: "#fff" },
   { name: "Research",            color: "var(--tag-research)", ink: "#fff" },
-  { name: "Industry",            color: "var(--tag-industry)", ink: "#fff" },
 ];
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
-const color = (n) => (CATEGORIES.find((c) => c.name === n) || {}).color || "var(--tag-industry)";
+const color = (n) => (CATEGORIES.find((c) => c.name === n) || {}).color || "#5F6368";
 const ink = (n) => (CATEGORIES.find((c) => c.name === n) || {}).ink || "#fff";
 const fmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric" });
 const short = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" });

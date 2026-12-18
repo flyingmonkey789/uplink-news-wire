@@ -10,7 +10,7 @@ press, analysts, vendors, standards bodies and Google News, filters them, has Cl
 Haiku score and summarize them, groups duplicate coverage, and commits
 `docs/feed.json` and `docs/feed.xml`. GitHub Pages serves the site from `docs/`.
 
-Categories: **Technology, Business & Markets, Policy & Regulation, Security, Research, Industry**. Publish threshold 6.
+Categories: **Technology, Markets, Policy, Security, Research**. Publish threshold 6.
 
 Not enabled yet (phase 3): LinkedIn drafts to Notion (`pipeline/social.py`) and the
 weekly review issue (`pipeline/review.py`). Their workflows were removed; the code is kept.
@@ -32,7 +32,7 @@ queries.yaml ─┘   (state)  (keywords)  (score, category,  (same    (daily, �
    match a networking keyword pattern in `config.yaml`. Free, and cuts most of the noise
    before anything is sent to the API.
 4. **Editor**: Claude Haiku scores each item 0–10 against the rubric, assigns one of
-   **Technology, Business & Markets, Policy & Regulation, Security, Research, Industry**, a sector, and writes a
+   **Technology, Markets, Policy, Security, Research**, a sector, and writes a
    neutral one-sentence summary in its own words. It also flags which items cover
    the same event, including stories already published in the last 72 hours.
 5. **Group**: coverage of one event becomes one story. The link goes to the best

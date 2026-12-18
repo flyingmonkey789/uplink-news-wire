@@ -17,7 +17,11 @@ ROOT = Path(os.environ.get("OTWIRE_ROOT", Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 DOCS = ROOT / "docs"
 
-CATEGORIES = ["Technology", "Business & Markets", "Policy & Regulation", "Security", "Research", "Industry"]
+CATEGORIES = ["Technology", "Markets", "Policy", "Security", "Research"]
+# Older category names, mapped when stories are loaded or the editor returns one.
+CATEGORY_ALIASES = {"Products": "Technology", "Deals": "Markets", "Standards & Policy": "Policy",
+                    "Policy & Regulation": "Policy", "Industry": "Markets",
+                    "Business & Markets": "Markets"}
 SOURCE_TYPES = ["gov", "research", "media", "vendor"]
 
 

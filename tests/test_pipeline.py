@@ -109,7 +109,7 @@ def test_blocklist_and_pin(repo):
     (root / "blocklist.yaml").write_text("title_patterns: ['steel plant']\n")
     (root / "pinned.yaml").write_text(
         "pinned:\n  - {url: 'https://gov.example/guidance', title: 'Joint network device guidance', "
-        "category: 'Policy & Regulation', source: CISA, summary: 'Agencies published guidance for network devices.'}\n")
+        "category: Policy, source: CISA, summary: 'Agencies published guidance for network devices.'}\n")
     run.main(["--mock-editor"])
     feed = json.loads((root / "docs/feed.json").read_text())
     assert not any("steel plant" in f["title"] for f in feed)

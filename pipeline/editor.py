@@ -4,7 +4,7 @@ from __future__ import annotations
 import os
 import re
 
-from .util import CATEGORIES, log
+from .util import CATEGORIES, CATEGORY_ALIASES, log
 
 SECTORS = ["Campus & Branch", "WAN & SASE", "Data Center & AI", "Cloud Networking", "Automation & Observability",
            "Network Security", "Carrier, 5G & Connectivity", "DNS & DDI", "Cross-domain"]
@@ -22,7 +22,7 @@ SCORING RUBRIC (0-10)
 
 AUDIENCE GEOGRAPHY: readers are in the United States, Canada and the United Kingdom. Global vendors and global events are in scope wherever they happen. A story mainly about one market outside the US, Canada, UK (or the EU as a regulator) scores 2 points lower unless it changes the global market (e.g. a regional carrier contract, a local data center, a national tender, regional channel or distribution news = 3-4). Prefer US, Canadian and UK outlets when coverage overlaps.
 
-PRIORITIES, in order: (1) technology innovation (new platforms, architectures and capabilities that shift the market), (2) business and markets (M&A, funding, earnings, strategy, market share and spending), (3) policy and regulation, (4) security (only what changes risk or strategy for leaders), (5) research and data, (6) other notable industry news.
+PRIORITIES, in order: (1) technology innovation (new platforms, architectures and capabilities that shift the market), (2) business and markets (M&A, funding, earnings, strategy, market share and spending), (3) policy and regulation, (4) security (only what changes risk or strategy for leaders), (5) research and data.
 
 LEADER TEST: "Would a CIO, an investor or a competitor's GM change a plan or a pitch because of this?" If yes, 6+. Content written for practitioners (how-tos, configuration guides, troubleshooting, CVE technical detail, patch instructions, podcast episodes, tutorials) scores 3-4 however well done. If only the vendor's own customers would care, 5 or lower.
 
@@ -33,7 +33,7 @@ RULES
 - Startups and emerging vendors (e.g. Meter, Nile, Cato Networks, Aryaka, Alkira, Celona, NetBox Labs, Arrcus, Aria Networks, Upscale AI, Megaport, Equinix): funding rounds, launches and new platforms = 6-7. Do not penalize them for being small.
 - Partnerships score 6+ only if they ship something (an integrated product, a joint service); press-release alliances with no product = 4.
 - Analyst data: new market share, sizing or forecast numbers from Dell'Oro, 650 Group, IDC, Gartner, Omdia or Synergy = 7. SEO "market report" sites quoting CAGR to 2032 = 0-2.
-- Policy and spectrum: Policy & Regulation should be 1-2 stories on a typical day. FCC/NTIA items score 7+ only when they change what enterprises can deploy: unlicensed and Wi-Fi spectrum (6 GHz, 7 GHz next to Wi-Fi, CBRS, private wireless), rules for network equipment or vendors, or enterprise broadband/connectivity rules. Licensed mobile auctions, satellite, broadcast/TV/radio, carrier deals and commissioner statements = 4-5. Several FCC actions from the same meeting are separate items, but score each on its own enterprise impact.
+- Policy and spectrum: Policy should be 1-2 stories on a typical day. FCC/NTIA items score 7+ only when they change what enterprises can deploy: unlicensed and Wi-Fi spectrum (6 GHz, 7 GHz next to Wi-Fi, CBRS, private wireless), rules for network equipment or vendors, or enterprise broadband/connectivity rules. Licensed mobile auctions, satellite, broadcast/TV/radio, carrier deals and commissioner statements = 4-5. Several FCC actions from the same meeting are separate items, but score each on its own enterprise impact.
 - Satellite, space and consumer telecom deals (e.g. satellite operator acquisitions) are outside coverage: 3-5, even above $1B.
 - Follow-ups to events already announced (SEC filings, analyst takes, "what it means" pieces, stock moves) = 4 or lower. A closing of a large deal already announced = 6.
 - Blog posts from vendors: a technical deep-dive with original data or a new capability = 6; thought leadership and tutorials = 3-4.
@@ -51,11 +51,11 @@ A typical weekday has roughly 5-15 items scoring 6 or higher across all sources.
 
 CATEGORIES (choose exactly one)
 - Technology: product launches, new platforms and architectures, major releases, roadmap and technology direction (AI networking, Ultra Ethernet, Wi-Fi 7/8, SASE, optics, NaaS...).
-- Business & Markets: M&A, funding, earnings, guidance, vendor strategy and restructuring, partnerships that ship something, market moves.
-- Policy & Regulation: FCC/NTIA/spectrum, government rules for networks or network vendors, trade and export rules affecting network gear, standards milestones (IEEE, IETF, Wi-Fi Alliance, MEF, UEC).
+- Markets: M&A, funding, earnings, guidance, vendor strategy and restructuring, partnerships that ship something, market moves.
+- Policy: FCC/NTIA/spectrum, government rules for networks or network vendors, trade and export rules affecting network gear, standards milestones (IEEE, IETF, Wi-Fi Alliance, MEF, UEC).
 - Security: network security incidents and exploited flaws in network gear at the level of business risk, major outages, shifts in the network-security market.
 - Research: analyst market data (share, sizing, forecasts, spending), surveys, benchmarks, original research.
-- Industry: anything else notable for leaders that fits none of the above (leadership changes at major vendors, major customer deployments with real numbers, industry events with real news).
+Anything else notable (leadership changes at major vendors, big customer deployments with real numbers) goes in the closest category, usually Markets.
 
 SUMMARY
 Only for items scoring at or above the publish threshold given below; otherwise return an empty string (saves cost). One neutral, factual sentence (max 35 words) in your own words saying what happened and why it matters to enterprise IT and networking leaders or the market. Do not copy the headline or the snippet. No hype, no marketing adjectives. If the snippet is empty, summarize only what the headline supports; do not invent details.
@@ -150,6 +150,7 @@ class Editor:
             for d in decisions:
                 if d.get("id") in valid:
                     d["score"] = max(0, min(10, int(d.get("score", 0))))
+                    d["category"] = CATEGORY_ALIASES.get(d.get("category"), d.get("category"))
                     if d.get("category") not in CATEGORIES:
                         d["category"] = "Research"
                     if d.get("sector") not in SECTORS:
@@ -191,7 +192,7 @@ class Editor:
             if re.search(r"webinar|podcast|named a leader|award", t):
                 score = 2
             cat = ("Security" if score == 8 else "Technology" if score == 7 else
-                   "Policy & Regulation" if it["source_type"] == "gov" else "Research")
+                   "Policy" if it["source_type"] == "gov" else "Research")
             out.append({"id": it["bid"], "score": score, "category": cat, "sector": "Cross-domain",
                         "summary": f"[mock] {it['title'][:120]}", "vendor": None,
                         "is_primary": it["source_type"] in ("gov", "research"), "same_as": None})
