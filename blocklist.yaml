@@ -1,5 +1,12 @@
 # Remove a story from the feed. Takes effect on the next run. Case-insensitive.
-urls: []
+urls:
+  # Duplicate coverage published on the first run (batches split the same event)
+  - https://pulse2.com/palo-alto-networks-to-acquire-clutch-security-to-secure-ai-agent-identities/
+  - https://grafa.com/en/news/united-states/palo-alto-networks-acquires-clutch-security-ai-agents
+  - https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/
+  - https://tvnewscheck.com/regulation/article/fcc-launches-proceeding-to-prepare-7-ghz-band-for-auction/
+  - https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal
+  - https://www.neoteo.com/en/cisa-flags-actively-exploited-cisco-and-fortinet-flaws   # overlaps the Cisco and FortiWeb stories
 domains:
   - tech-insider.org      # low-quality rewrite site (from OT Wire)
   - marketbeat.com        # automated stock-holding spam

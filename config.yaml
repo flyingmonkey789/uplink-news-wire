@@ -10,9 +10,9 @@ site:
 
 editor:
   model: claude-haiku-5-5
-  batch_size: 20            # items per API call
+  batch_size: 60            # items per API call; large so coverage of one event lands in one batch and gets grouped
   max_items_per_run: 150    # safety valve on spend; extras wait for next run
-  max_tokens: 4000
+  max_tokens: 12000
 
 publishing:
   threshold: 6              # publish items scoring >= this (was 7 until Oct 29)

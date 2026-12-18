@@ -36,7 +36,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
   :root {
-    --bg: #F5F5F7;
+    --bg: #F2F2F4;
     --surface: #FFFFFF;
     --ink: #1D1D1F;
     --ink-2: #424245;
@@ -45,12 +45,14 @@
     --line: rgba(0,0,0,0.08);
     --black: #0A0A0A;
     --link: #0066CC;
-    --yellow: #FFD60A;
-    --tag-advisory: #FFD60A;
-    --tag-tech: #FF9F5A;
-    --tag-incident: #FF8FAB;
-    --tag-research: #8AD4FF;
-    --tag-policy: #B6F09C;
+    --yellow: #E3ECF8;   /* Uplink: soft blue fill where OT Wire used yellow */
+    --accent: #0066CC;
+    --led: #1A7F37;
+    --tag-products: #0066CC;
+    --tag-deals: #1A7F37;
+    --tag-research: #6E40C9;
+    --tag-security: #D1242F;
+    --tag-policy: #BC4C00;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
     --grotesk: "Space Grotesk", var(--sans);
     --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -649,6 +651,29 @@
   .fp-name { font-size: 40px; line-height: 1; }
   .fp-id .byline { font-size: 14.5px; line-height: 1.2; }
   .fp-rule { margin: 26px 0 32px; }
+
+  /* ---------- Uplink theme: OT Wire layout, calmer finish ----------
+     Normal (non-pastel) category colors with white text, #F2F2F4 ground,
+     blue "Up" highlight, green LIVE light. Hard black offset shadows and
+     thick black outlines from OT Wire are dropped; fonts and image
+     rounding are unchanged. */
+  .hilite, .fp-name .hilite, .mast-tag .hilite { background: var(--accent); color: #fff; }
+  .tag, .st .tag, .cd-tags .tag, .art-tag { color: #fff; border: 0; }
+  .live { background: transparent; color: var(--bg); padding: 0; display: inline-flex; align-items: center; gap: 6px; }
+  .live::before { content: ""; width: 7px; height: 7px; margin: 0; border-radius: 50%; background: var(--led); box-shadow: 0 0 6px #34C759; animation: ledpulse 2s ease-in-out infinite; }
+  @keyframes ledpulse { 50% { opacity: .35; } }
+  .lst h2::before, .ms-h::before { width: 7px; height: 7px; border: 0; border-radius: 50% !important; background: var(--led); box-shadow: 0 0 6px #34C759; }
+  .sec-h::before, .agent-mark, .ms-dot { border: 0; }
+  .brand-mark, .mast-mark, .art-card, .art-count, .card-brut, .filter-box, .rss, .cd-img { box-shadow: none !important; }
+  .art-card, .art-count, .card-brut, .filter-box, .rss { border: 1px solid var(--line); border-radius: 10px; }
+  .brand-mark, .mast-mark { border: 0; border-radius: 5px; background: var(--accent); color: #fff; }
+  .art-sticker { box-shadow: none; border-radius: 10px; color: #fff; }
+  .chip, .chip[aria-pressed="true"], .chip:hover, .field:focus, .controls .field:focus,
+  .mini-btn:hover, .modal-close:hover, .promises a:hover, .search-btn:hover, .search.open .search-btn,
+  .btn-brut, .btn-brut:hover, .rss-btn:hover, .mast-mark:hover, .cd a:hover .cd-img { box-shadow: none !important; transform: none !important; }
+  .rss-btn { color: #fff; }
+  .cvss { color: #fff; }
+  @media (prefers-reduced-motion: reduce) { .live::before { animation: none; } }
 </style>
 </head>
 <body>
@@ -691,7 +716,7 @@
   </div>
   <div class="agents">
     <div class="agent">
-      <h3><span class="agent-mark" style="background:var(--tag-advisory)"></span>On your iPhone</h3>
+      <h3><span class="agent-mark" style="background:var(--tag-products)"></span>On your iPhone</h3>
       <p>Open networking.news in Safari, tap the Share button, then choose Add to Home Screen. Keep Open as Web App switched on and tap Add.</p>
     </div>
     <div class="agent">
@@ -719,11 +744,11 @@
       <p>Checks more than 45 networking news, analyst, vendor and standards sources every hour for new stories.</p>
     </div>
     <div class="agent">
-      <h3><span class="agent-mark" style="background:var(--tag-tech)"></span>The Correlation Agent</h3>
+      <h3><span class="agent-mark" style="background:var(--tag-deals)"></span>The Correlation Agent</h3>
       <p>Deduplicates coverage and ranks each story against a defined set of relevance criteria to exclude vendor fluff, low-severity alerts, and noise.</p>
     </div>
     <div class="agent">
-      <h3><span class="agent-mark" style="background:var(--tag-advisory)"></span>The Execution Agent</h3>
+      <h3><span class="agent-mark" style="background:var(--tag-products)"></span>The Execution Agent</h3>
       <p>Publishes the highest-ranked stories to this feed, each linked to its original source.</p>
     </div>
   </div>
@@ -753,10 +778,10 @@
 const FEED_URL = "feed.json";
 const RSS_URL = new URL("feed.xml", location.href).href;
 const CATEGORIES = [
-  { name: "Products",           color: "var(--tag-tech)" },
-  { name: "Deals",              color: "var(--tag-advisory)" },
+  { name: "Products",           color: "var(--tag-products)" },
+  { name: "Deals",              color: "var(--tag-deals)" },
   { name: "Research",           color: "var(--tag-research)" },
-  { name: "Security",           color: "var(--tag-incident)" },
+  { name: "Security",           color: "var(--tag-security)" },
   { name: "Standards & Policy", color: "var(--tag-policy)" },
 ];
 
