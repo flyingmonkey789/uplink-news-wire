@@ -10,16 +10,6 @@
     "image": ""
   },
   {
-    "url": "https://www.fierce-network.com/wireless/fcc-oks-rocket-labs-8b-acquisition-iridium",
-    "published": "2026-12-18T03:05:55Z",
-    "category": "Standards & Policy",
-    "source": "Fierce Network",
-    "sector": "Carrier, 5G & Connectivity",
-    "title": "FCC OKs Rocket Lab’s $8B acquisition of Iridium",
-    "summary": "The FCC approved Rocket Lab's $8 billion acquisition of Iridium, including transfer of Iridium's L-band spectrum for direct-to-device services.",
-    "image": ""
-  },
-  {
     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
     "published": "2026-12-17T23:32:20Z",
     "category": "Security",
@@ -70,12 +60,12 @@
     "image": "https://cdn.idc.com/document-image?containerId=lcEUR155318826"
   },
   {
-    "url": "https://feeds.fortinet.com/~/977269745/0/fortinet/news~Fortinet-Introduces-FortiAgent-to-Unify-Network-and-Security-Operations-Across-the-Security-Fabric.html",
+    "url": "https://www.marketscreener.com/news/fortinet-launches-fortiagent-ai-workspace-for-network-security-operations-ce7850dddb8eff22",
     "published": "2026-12-17T14:00:00Z",
     "category": "Products",
-    "source": "Fortinet",
+    "source": "marketscreener.com",
     "sector": "Network Security",
-    "title": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
+    "title": "Fortinet Launches FortiAgent AI Workspace for Network, Security Operations",
     "summary": "Fortinet introduces FortiAgent, an AI workspace aimed at unifying network and security operations across its Security Fabric.",
     "image": ""
   },
