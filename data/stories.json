@@ -1,5 +1,22 @@
 [
   {
+    "id": "S131",
+    "url": "https://flipit.money/flips/cato-networks-targets-a-2027-ipo-for-its-cybersecurity-business",
+    "published": "2026-12-18T21:51:53Z",
+    "category": "Markets",
+    "source": "FlipItMoney",
+    "sector": "Network Security",
+    "title": "Cato Networks targets a 2027 IPO for its cybersecurity business",
+    "summary": "Cato Networks reportedly targets a 2027 IPO for its cybersecurity business, signaling the SASE vendor's public-market plans.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": "cato networks",
+    "origin": "query:emerging-vendors-a",
+    "added_at": "2026-12-19T00:39:39Z",
+    "image": ""
+  },
+  {
     "id": "S128",
     "url": "https://news.lavx.hu/article/tp-link-systems-rebrands-as-arqorem-as-fcc-blocks-new-wi-fi-8-routers",
     "published": "2026-12-18T17:00:56Z",
