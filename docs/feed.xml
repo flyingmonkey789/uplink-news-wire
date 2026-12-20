@@ -6,7 +6,15 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 21:51:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:21:01 +0000</lastBuildDate>
+    <item>
+      <title>Worldwide Quarterly Network Infrastructure Tracker</title>
+      <link>https://my.idc.com/getfile.dyn?containerId=IDC_P23118&amp;attachmentId=47582082</link>
+      <guid isPermaLink="true">https://my.idc.com/getfile.dyn?containerId=IDC_P23118&amp;attachmentId=47582082</guid>
+      <pubDate>Sun, 20 Dec 2026 06:21:01 +0000</pubDate>
+      <category>Research</category>
+      <description>IDC's quarterly network infrastructure tracker provides new market share and spending data for enterprise networking vendors. (Source: IDC | Trusted Tech Intelligence)</description>
+    </item>
     <item>
       <title>Cato Networks targets a 2027 IPO for its cybersecurity business</title>
       <link>https://flipit.money/flips/cato-networks-targets-a-2027-ipo-for-its-cybersecurity-business</link>

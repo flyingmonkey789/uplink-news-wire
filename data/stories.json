@@ -1,5 +1,22 @@
 [
   {
+    "id": "S132",
+    "url": "https://my.idc.com/getfile.dyn?containerId=IDC_P23118&attachmentId=47582082",
+    "published": "2026-12-20T06:21:01Z",
+    "category": "Research",
+    "source": "IDC | Trusted Tech Intelligence",
+    "sector": "Cross-domain",
+    "title": "Worldwide Quarterly Network Infrastructure Tracker",
+    "summary": "IDC's quarterly network infrastructure tracker provides new market share and spending data for enterprise networking vendors.",
+    "score": 7,
+    "source_type": "research",
+    "is_primary": true,
+    "vendor_key": "idc",
+    "origin": "query:analyst-press-rooms",
+    "added_at": "2026-12-20T13:29:52Z",
+    "image": ""
+  },
+  {
     "id": "S131",
     "url": "https://flipit.money/flips/cato-networks-targets-a-2027-ipo-for-its-cybersecurity-business",
     "published": "2026-12-18T21:51:53Z",
