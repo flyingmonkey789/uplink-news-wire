@@ -1,5 +1,65 @@
 [
   {
+    "url": "https://www.thedailyscrumnews.com/palo-alto-networks-agrees-to-acquire-clutch-security-to-protect-ai-agents-inside-companies/",
+    "published": "2026-12-21T18:03:45Z",
+    "category": "Markets",
+    "source": "The Daily Scrum News",
+    "sector": "Network Security",
+    "title": "Palo Alto Networks Agrees To Acquire Clutch Security To Protect AI Agents Inside Companies",
+    "summary": "Palo Alto Networks agreed to acquire Clutch Security, an AI-agent security startup, reportedly for about $500M, extending its SASE and AI security portfolio.",
+    "image": ""
+  },
+  {
+    "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
+    "published": "2026-12-21T17:46:31Z",
+    "category": "Markets",
+    "source": "GeekWire",
+    "sector": "Automation & Observability",
+    "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
+    "summary": "Cisco acquired AI security startup Crimson Ray for its Splunk unit, a small tuck-in that signals continued AI security consolidation.",
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/crimson-ray-splunk-square.png"
+  },
+  {
+    "url": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/",
+    "published": "2026-12-21T16:40:50Z",
+    "category": "Security",
+    "source": "Cybersecurity Dive",
+    "sector": "Network Security",
+    "title": "SonicWall flags attempted exploitation of critical SMA 1000 flaw",
+    "summary": "SonicWall reports attempted exploitation of a critical SMA 1000 VPN-appliance flaw, a security risk for enterprises running its remote access gateways.",
+    "image": ""
+  },
+  {
+    "url": "https://journalarta.com/en/2026/12/21/crowdstrike-palo-alto-fortinet-cybersecurity-revenue-outlooks/",
+    "published": "2026-12-21T15:39:07Z",
+    "category": "Markets",
+    "source": "JournalArta",
+    "sector": "Network Security",
+    "title": "CrowdStrike, Palo Alto and Fortinet Raise Revenue Outlooks",
+    "summary": "CrowdStrike, Palo Alto Networks and Fortinet raised revenue outlooks, signalling continued demand for security platforms that include network-adjacent products.",
+    "image": "https://journalarta.com/wp-content/uploads/2026/12/crowdstrike-palo-alto-and-fortinet-raise-revenue-outlooks-e33fc2-ja-discover-1200x675.jpg"
+  },
+  {
+    "url": "https://www.networkworld.com/article/4261983/conflicting-network-data-threatens-netsecops-success.html",
+    "published": "2026-12-21T14:51:46Z",
+    "category": "Research",
+    "source": "Network World",
+    "sector": "Automation & Observability",
+    "title": "Conflicting network data threatens NetSecOps success",
+    "summary": "EMA survey of 307 IT and security professionals finds rising network-security collaboration but widespread conflicting network data sources that hinder NetSecOps.",
+    "image": "https://www.networkworld.com/wp-content/uploads/2026/12/4261983-0-42430900-1797864705-shutterstock_2781778569.jpg?quality=50&strip=all&w=1024"
+  },
+  {
+    "url": "https://www.msspalert.com/news/megaport-completes-84-million-dollar-acquisition-of-aryaka-networks",
+    "published": "2026-12-21T14:01:13Z",
+    "category": "Markets",
+    "source": "MSSP Alert",
+    "sector": "Cloud Networking",
+    "title": "Megaport completes 84 million dollar acquisition of Aryaka Networks",
+    "summary": "Megaport completed its roughly $84M acquisition of Aryaka Networks, combining cloud interconnect with SD-WAN and SASE services.",
+    "image": "https://files.cyberriskalliance.com/wp-content/uploads/2026/12/AdobeStock_2186273810-1.jpeg"
+  },
+  {
     "url": "https://my.idc.com/getfile.dyn?containerId=IDC_P23118&attachmentId=47582082",
     "published": "2026-12-20T06:21:01Z",
     "category": "Research",
