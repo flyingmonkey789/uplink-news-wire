@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://www.fcc.gov/document/fcc-votes-modernize-intercarrier-compensation-framework-0",
+    "published": "2026-12-21T22:51:42Z",
+    "category": "Policy",
+    "source": "Federal Communications Commission (.gov)",
+    "sector": "Carrier, 5G & Connectivity",
+    "title": "FCC Votes to Modernize Intercarrier Compensation Framework",
+    "summary": "The FCC voted to modernize the intercarrier compensation framework, a change affecting how carriers price and route voice traffic.",
+    "image": ""
+  },
+  {
+    "url": "https://www.networkworld.com/article/4262743/linux-7-4-boosts-tcp-performance-and-advances-network-hardware-offload.html",
+    "published": "2026-12-21T19:23:48Z",
+    "category": "Technology",
+    "source": "Network World",
+    "sector": "Cloud Networking",
+    "title": "Linux 7.4 boosts TCP performance and advances network hardware offload",
+    "summary": "Linux 7.4 ships with large networking updates, including TCP performance gains and expanded network hardware offload capabilities relevant to enterprise infrastructure.",
+    "image": "https://www.networkworld.com/wp-content/uploads/2026/04/4158187-0-28435300-1776130803-linux-code-binary-100938204-orig-100942778-orig.jpg?quality=50&strip=all&w=1024"
+  },
+  {
     "url": "https://www.thedailyscrumnews.com/palo-alto-networks-agrees-to-acquire-clutch-security-to-protect-ai-agents-inside-companies/",
     "published": "2026-12-21T18:03:45Z",
     "category": "Markets",
