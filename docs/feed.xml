@@ -6,7 +6,23 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 09:52:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:57:08 +0000</lastBuildDate>
+    <item>
+      <title>Palo Alto Networks to buy offensive AI security startup Terra Security</title>
+      <link>https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/</link>
+      <guid isPermaLink="true">https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:57:08 +0000</pubDate>
+      <category>Markets</category>
+      <description>Palo Alto Networks agreed to acquire Terra Security, an agentic offensive security startup, to add AI-driven attack testing to its platform; the deal is reportedly around $500M to $550M. (Source: CyberScoop)</description>
+    </item>
+    <item>
+      <title>Ivanti takes ITSM cloud service offline, urges customers to rotate credentials</title>
+      <link>https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html</link>
+      <guid isPermaLink="true">https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:57:32 +0000</pubDate>
+      <category>Security</category>
+      <description>Ivanti took its ITSM cloud service offline after an AI-enabled breach and urged customers to rotate credentials; the incident is not a network-gear exploit. (Source: CSO Online)</description>
+    </item>
     <item>
       <title>NetBox Labs Secures $85M Series C to Help Teams Manage AI-Era Datacenters and Networks</title>
       <link>https://theaiinsider.tech/2026/12/22/netbox-labs-secures-85m-series-c-to-help-teams-manage-ai-era-datacenters-and-networks/</link>

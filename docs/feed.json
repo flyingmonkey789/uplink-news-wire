@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+    "published": "2026-12-23T16:57:08Z",
+    "category": "Markets",
+    "source": "CyberScoop",
+    "sector": "Network Security",
+    "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+    "summary": "Palo Alto Networks agreed to acquire Terra Security, an agentic offensive security startup, to add AI-driven attack testing to its platform; the deal is reportedly around $500M to $550M.",
+    "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2292613886-1.jpg"
+  },
+  {
+    "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
+    "published": "2026-12-23T00:57:32Z",
+    "category": "Security",
+    "source": "CSO Online",
+    "sector": "Cross-domain",
+    "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+    "summary": "Ivanti took its ITSM cloud service offline after an AI-enabled breach and urged customers to rotate credentials; the incident is not a network-gear exploit.",
+    "image": "https://www.csoonline.com/wp-content/uploads/2026/06/4183735-0-28918400-1781122413-shutterstock_622693508.jpg?quality=50&strip=all&w=1024"
+  },
+  {
     "url": "https://theaiinsider.tech/2026/12/22/netbox-labs-secures-85m-series-c-to-help-teams-manage-ai-era-datacenters-and-networks/",
     "published": "2026-12-22T09:52:23Z",
     "category": "Markets",
