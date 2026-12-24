@@ -1,5 +1,22 @@
 [
   {
+    "id": "S147",
+    "url": "https://finance.yahoo.com/technology/articles/fortinet-ftnt-adds-enterprise-dlp-170941667.html",
+    "published": "2026-12-24T17:09:41Z",
+    "category": "Markets",
+    "source": "Yahoo Finance",
+    "sector": "Network Security",
+    "title": "Fortinet (FTNT) Adds Enterprise DLP Capabilities With A UK Security Acquisition",
+    "summary": "Fortinet is acquiring a UK security company to add enterprise data loss prevention capabilities to its platform, extending its SASE and network security portfolio.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": "fortinet",
+    "origin": "query:major-vendors",
+    "added_at": "2026-12-24T18:53:21Z",
+    "image": "https://s.yimg.com/lo/mysterio/api/23bda8528e6181a75977abd1359da096a049e357bd9842857e98702c7d5b368a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F9cd311e6154ca71b7a55ce9509ae684e.jpg"
+  },
+  {
     "id": "S146",
     "url": "https://www.law360.com/technology/articles/2570933/ftc-puts-marvell-s-115b-ai-optics-buy-under-a-microscope",
     "published": "2026-12-24T00:45:21Z",
