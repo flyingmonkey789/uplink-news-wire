@@ -6,7 +6,15 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 16:57:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:45:21 +0000</lastBuildDate>
+    <item>
+      <title>FTC Puts Marvell's $115B AI Optics Buy Under A Microscope</title>
+      <link>https://www.law360.com/technology/articles/2570933/ftc-puts-marvell-s-115b-ai-optics-buy-under-a-microscope</link>
+      <guid isPermaLink="true">https://www.law360.com/technology/articles/2570933/ftc-puts-marvell-s-115b-ai-optics-buy-under-a-microscope</guid>
+      <pubDate>Thu, 24 Dec 2026 00:45:21 +0000</pubDate>
+      <category>Policy</category>
+      <description>The FTC is reviewing Marvell's proposed $115B acquisition of an AI optics company, a regulatory step that could shape consolidation in AI data center optical networking. (Source: Law360)</description>
+    </item>
     <item>
       <title>Palo Alto Networks to buy offensive AI security startup Terra Security</title>
       <link>https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/</link>

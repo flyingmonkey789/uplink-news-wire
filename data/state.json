@@ -21211,197 +21211,267 @@
     "t:14b0c8552cd12737": "2026-12-23T23:10:49Z",
     "u:f66f37e97253be29": "2026-12-23T23:10:49Z",
     "t:18853da1befa8f97": "2026-12-23T23:10:49Z",
-    "u:e1f57f3270b051e5": "2026-12-23T23:10:49Z"
+    "u:e1f57f3270b051e5": "2026-12-23T23:10:49Z",
+    "u:952d98d0a6ac1515": "2026-12-24T03:25:36Z",
+    "t:34825cb2da26aa76": "2026-12-24T03:25:36Z",
+    "u:dcbc79b5022c00fe": "2026-12-24T03:25:36Z",
+    "t:b6cd9d3a6d184f48": "2026-12-24T03:25:36Z",
+    "t:b1679e1a21c591c0": "2026-12-24T03:25:36Z",
+    "u:58f055247c0b267d": "2026-12-24T03:25:36Z",
+    "t:1934cca467f7ab7e": "2026-12-24T03:25:36Z",
+    "u:2d2365f311a72e9c": "2026-12-24T03:25:36Z",
+    "t:f671cd98d19a8b14": "2026-12-24T03:25:36Z",
+    "u:21455b2944988597": "2026-12-24T03:25:36Z",
+    "t:320a5b36bec72fe6": "2026-12-24T03:25:36Z",
+    "u:eba81e1836555580": "2026-12-24T03:25:36Z",
+    "u:85fc25f0627428e0": "2026-12-24T03:25:36Z",
+    "t:5990b22f5128bf7b": "2026-12-24T03:25:36Z",
+    "t:b75a21f64830803a": "2026-12-24T03:25:36Z",
+    "u:2be3bea2a16a0b0e": "2026-12-24T03:25:36Z",
+    "u:f953d46605c52af8": "2026-12-24T03:25:36Z",
+    "t:8479c8962b7c096e": "2026-12-24T03:25:36Z",
+    "t:a43d70900f4e5f5a": "2026-12-24T03:25:36Z",
+    "u:4cf565785a791be0": "2026-12-24T03:25:36Z",
+    "t:43c367dea6c4c659": "2026-12-24T03:25:36Z",
+    "u:43bda8f97a44af5f": "2026-12-24T03:25:36Z",
+    "t:f04355e39218d514": "2026-12-24T03:25:36Z",
+    "u:7672bb3b76c5b53f": "2026-12-24T03:25:36Z",
+    "t:590c1b356273e25f": "2026-12-24T03:25:36Z",
+    "u:3c4ea7977f5c6c0f": "2026-12-24T03:25:36Z",
+    "u:05db6164224ab0b2": "2026-12-24T03:25:36Z",
+    "t:913d40213d95568a": "2026-12-24T03:25:36Z",
+    "u:28c2292700c1e15c": "2026-12-24T03:25:36Z",
+    "t:876ae351fe2b3303": "2026-12-24T03:25:36Z",
+    "u:0fab9bcfe071c284": "2026-12-24T03:25:36Z",
+    "t:d24cc4695c44cf0d": "2026-12-24T03:25:36Z",
+    "u:a40405c377de716d": "2026-12-24T03:25:36Z",
+    "t:c18607f6760bf9b7": "2026-12-24T03:25:36Z",
+    "u:6fa004095f263048": "2026-12-24T03:25:36Z",
+    "t:5aa5aec8a8074a85": "2026-12-24T03:25:36Z",
+    "u:1e5771f801b2942a": "2026-12-24T03:25:36Z",
+    "t:5d8f7744ac0377a5": "2026-12-24T03:25:36Z",
+    "t:787310095ed10fee": "2026-12-24T03:25:36Z",
+    "u:073dac4a3ea75866": "2026-12-24T03:25:36Z",
+    "u:161545da0ba69cdd": "2026-12-24T03:25:36Z",
+    "t:928fc8141c410213": "2026-12-24T03:25:36Z",
+    "u:159be6862b44ce14": "2026-12-24T03:25:36Z",
+    "t:bc64484b63547292": "2026-12-24T03:25:36Z",
+    "t:82416aea3914bc17": "2026-12-24T03:25:36Z",
+    "u:b5f9ded88debbaf2": "2026-12-24T03:25:36Z",
+    "t:8314e23cc2bc9270": "2026-12-24T03:25:36Z",
+    "u:b5f84e0bd9afae0b": "2026-12-24T03:25:36Z",
+    "t:32af44403d49b0c7": "2026-12-24T03:25:36Z",
+    "u:77d5c9f46e43d3e8": "2026-12-24T03:25:36Z",
+    "t:0872b2257f880137": "2026-12-24T03:25:36Z",
+    "u:456ae418c75e8f0a": "2026-12-24T03:25:36Z",
+    "t:cb158e8be9d73e7b": "2026-12-24T03:25:36Z",
+    "u:53f326cc8c42e64a": "2026-12-24T03:25:36Z",
+    "u:5c84919d16986e1d": "2026-12-24T03:25:36Z",
+    "t:0d28a537279138e8": "2026-12-24T03:25:36Z",
+    "t:d493c08ad0965ea9": "2026-12-24T03:25:36Z",
+    "u:5b276f86cd610e90": "2026-12-24T03:25:36Z",
+    "u:1bd5c409fc8cd74c": "2026-12-24T03:25:36Z",
+    "t:4d967d3cd39bf18c": "2026-12-24T03:25:36Z",
+    "t:2edeb8a7eeda7a55": "2026-12-24T03:25:36Z",
+    "u:b5a646cca9202790": "2026-12-24T03:25:36Z",
+    "u:9a2891f48466fe91": "2026-12-24T03:25:36Z",
+    "t:f61b9e17f04f8d5b": "2026-12-24T03:25:36Z",
+    "u:43a2470adddb16ed": "2026-12-24T03:25:36Z",
+    "t:66f4eb49d95dec6d": "2026-12-24T03:25:36Z",
+    "t:2717f81ddd75a492": "2026-12-24T03:25:36Z",
+    "u:d8921ac2516dbe05": "2026-12-24T03:25:36Z",
+    "t:4e07298df9f8d476": "2026-12-24T03:25:36Z",
+    "u:82545ba7f3fd0578": "2026-12-24T03:25:36Z"
   },
   "gnews_cache": {
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUEc1U3h2Q2Fsa3pJX1dhX1M2b004SjJZMkNjaEJOSXdTVTVKZTZtMGJqTHFQbkoxdng1SVVuMTlWMW9GbmJDX1pURkQ5bTRjVkY3Y25vQlcwZ05JRnhKNkI3SFJJUXM0TUw3bjNIM3R0bVV3SHhEa2pPeHY0cF8wQU1ESkYtaDBLMFFzQTBqdEZfUm95M0hUMlNadW1mblpiS1laTDY3UDhqaTFkM1JhV3FtX2ltQ2xPNG5kQ0RjTmdjZw?oc=5": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDRXUnM5dXpBZEhtSm1VRGhSTzJtUXI5SHduUGdwdzBqcE91NWRJODljNGhWMGVBRG5vMUxSUDdDT0VDal8tZnNYenFnUmJJVUJzN3VzaTV5WndKdTNxTWpjXy1kbURmUmVCUTV6a2h1NGZGNmNoRzhFak5UQ0d3cWVKMkJpMWVLLU8tSmVYY0Q4d2dCZG5NMEx3QVNlb0IwVzlrcUppV3czUnfSAVZBVV95cUxQNnVTR29yQ2FzOWQ4REp0dnU0Z21UNG55ejR0N0tmN3hkNVBzLVlmdTEyTHFuNkgycEVqaU80Z2lPaTFtaVhwZlVYS0QtSkNrOFpLZ29OUQ?oc=5": "https://www.law360.com/technology/articles/2570933/ftc-puts-marvell-s-115b-ai-optics-buy-under-a-microscope"
   },
   "feeds": {
     "feed:network-world": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 20
     },
     "feed:fierce-network": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 25
     },
     "feed:light-reading": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 50
     },
     "feed:packet-pushers": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 1881
     },
     "feed:the-register": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 50
     },
     "feed:dcd": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 20
     },
     "feed:next-platform": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 87
     },
     "feed:dark-reading": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 50
     },
     "feed:securityweek": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:bleepingcomputer": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 15
     },
     "feed:delloro": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:650group": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:ietf-blog": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 613
     },
     "feed:mef": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 153
     },
     "feed:uec": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:ntia": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:cisa-advisories": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:cisa-alerts": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 30
     },
     "feed:cisco": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 20
     },
     "feed:cloudflare-blog": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 20
     },
     "feed:nvidia-news": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 20
     },
     "feed:fortinet-press": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 10
     },
     "feed:hpe": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 30
     },
     "feed:megaport-blog": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 394
     },
     "query:sase-sdwan": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 0
     },
     "query:campus-wifi": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 1
     },
     "query:ai-networking": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 8
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 7
     },
     "query:major-vendors": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 36
     },
     "query:outages": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 2
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 1
     },
     "query:analyst-market": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 0
     },
     "query:automation-aiops": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 1
     },
     "query:private5g-naas": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 9
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 6
     },
     "query:standards-policy": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 9
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 8
     },
     "query:sase-vendors": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 46
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 47
     },
     "query:dc-optics-vendors": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 28
     },
     "query:ddi-nicheco": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 3
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 4
     },
     "query:network-gear-vulns": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 29
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 30
     },
     "query:wifi-alliance-ieee": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 12
     },
     "query:analyst-press-rooms": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 47
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 36
     },
     "query:wire-services": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 100
     },
     "query:emerging-vendors-a": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 4
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 5
     },
     "query:emerging-vendors-b": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 1
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 2
     },
     "query:emerging-vendor-sites": {
-      "last_success": "2026-12-23T23:10:49Z",
+      "last_success": "2026-12-24T03:25:36Z",
       "last_count": 4
     },
     "query:vendor-sites": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 39
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 35
     },
     "query:sdxcentral": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 3
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 2
     },
     "query:gov-sites": {
-      "last_success": "2026-12-23T23:10:49Z",
-      "last_count": 21
+      "last_success": "2026-12-24T03:25:36Z",
+      "last_count": 20
     }
   },
-  "next_id": 146
+  "next_id": 147
 }
