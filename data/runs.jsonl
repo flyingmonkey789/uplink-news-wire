@@ -47,3 +47,4 @@
 {"ts": "2026-12-26T01:16:53Z", "fetched": 3795, "new": 20, "prefiltered_out": 13, "reviewed": 1, "published": 0, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 4443, "output_tokens": 92, "feed_size": 114}
 {"ts": "2026-12-26T07:26:28Z", "fetched": 3779, "new": 22, "prefiltered_out": 13, "reviewed": 4, "published": 0, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 4565, "output_tokens": 292, "feed_size": 114}
 {"ts": "2026-12-26T14:57:23Z", "fetched": 3774, "new": 41, "prefiltered_out": 29, "reviewed": 4, "published": 0, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 4616, "output_tokens": 283, "feed_size": 114}
+{"ts": "2026-12-26T19:28:12Z", "fetched": 1715, "new": 20, "prefiltered_out": 17, "reviewed": 1, "published": 0, "regrouped": 0, "failing_feeds": 4, "api_calls": 1, "input_tokens": 4380, "output_tokens": 92, "feed_size": 114}
