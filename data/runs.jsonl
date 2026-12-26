@@ -45,3 +45,4 @@
 {"ts": "2026-12-25T06:21:12Z", "fetched": 1985, "new": 54, "prefiltered_out": 35, "reviewed": 10, "published": 0, "regrouped": 0, "failing_feeds": 2, "api_calls": 1, "input_tokens": 5192, "output_tokens": 716, "feed_size": 114}
 {"ts": "2026-12-25T14:51:50Z", "fetched": 1861, "new": 67, "prefiltered_out": 40, "reviewed": 11, "published": 0, "regrouped": 0, "failing_feeds": 3, "api_calls": 1, "input_tokens": 5064, "output_tokens": 702, "feed_size": 114}
 {"ts": "2026-12-25T20:37:38Z", "fetched": 1851, "new": 28, "prefiltered_out": 17, "reviewed": 5, "published": 0, "regrouped": 0, "failing_feeds": 3, "api_calls": 1, "input_tokens": 4698, "output_tokens": 353, "feed_size": 114}
+{"ts": "2026-12-26T01:16:53Z", "fetched": 3795, "new": 20, "prefiltered_out": 13, "reviewed": 1, "published": 0, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 4443, "output_tokens": 92, "feed_size": 114}
