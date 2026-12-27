@@ -1,6 +1,5 @@
 {"ts": "2026-12-18T03:04:36Z", "fetched": 4016, "new": 478, "prefiltered_out": 290, "reviewed": 110, "published": 15, "regrouped": 0, "failing_feeds": 0, "api_calls": 6, "input_tokens": 28919, "output_tokens": 8915, "feed_size": 15}
 {"ts": "2026-12-18T03:16:17Z", "fetched": 1978, "new": 11, "prefiltered_out": 5, "reviewed": 3, "published": 0, "regrouped": 1, "failing_feeds": 4, "api_calls": 1, "input_tokens": 4613, "output_tokens": 372, "feed_size": 8}
-{"ts": "2026-12-06T04:59:00Z", "fetched": 3444, "new": 64, "prefiltered_out": 46, "reviewed": 10, "published": 1, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 5632, "output_tokens": 772, "feed_size": 87}
 {"ts": "2026-12-07T04:59:00Z", "fetched": 3435, "new": 37, "prefiltered_out": 30, "reviewed": 3, "published": 0, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 5142, "output_tokens": 382, "feed_size": 87}
 {"ts": "2026-12-08T04:59:00Z", "fetched": 3561, "new": 128, "prefiltered_out": 74, "reviewed": 30, "published": 2, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 6713, "output_tokens": 2150, "feed_size": 89}
 {"ts": "2026-12-09T04:59:00Z", "fetched": 3627, "new": 175, "prefiltered_out": 107, "reviewed": 44, "published": 3, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 7349, "output_tokens": 3186, "feed_size": 92}
@@ -49,3 +48,4 @@
 {"ts": "2026-12-26T14:57:23Z", "fetched": 3774, "new": 41, "prefiltered_out": 29, "reviewed": 4, "published": 0, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 4616, "output_tokens": 283, "feed_size": 114}
 {"ts": "2026-12-26T19:28:12Z", "fetched": 1715, "new": 20, "prefiltered_out": 17, "reviewed": 1, "published": 0, "regrouped": 0, "failing_feeds": 4, "api_calls": 1, "input_tokens": 4380, "output_tokens": 92, "feed_size": 114}
 {"ts": "2026-12-26T23:44:25Z", "fetched": 3761, "new": 14, "prefiltered_out": 6, "reviewed": 2, "published": 1, "regrouped": 0, "failing_feeds": 0, "api_calls": 1, "input_tokens": 4424, "output_tokens": 271, "feed_size": 115}
+{"ts": "2026-12-27T05:56:56Z", "fetched": 1728, "new": 28, "prefiltered_out": 14, "reviewed": 6, "published": 0, "regrouped": 0, "failing_feeds": 4, "api_calls": 1, "input_tokens": 4609, "output_tokens": 418, "feed_size": 115}
