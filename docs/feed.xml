@@ -6,7 +6,15 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 19:30:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:21:00 +0000</lastBuildDate>
+    <item>
+      <title>Fortinet launches AI agent for network and security operations</title>
+      <link>https://biz.chosun.com/en/en-it/2026/12/28/Y4KRQUV4QBDNTFQIU3MBMWZS7A/</link>
+      <guid isPermaLink="true">https://biz.chosun.com/en/en-it/2026/12/28/Y4KRQUV4QBDNTFQIU3MBMWZS7A/</guid>
+      <pubDate>Mon, 28 Dec 2026 01:21:00 +0000</pubDate>
+      <category>Technology</category>
+      <description>Fortinet has launched an AI agent aimed at automating network and security operations, adding agentic AI tooling to its management stack for enterprise teams. (Source: Chosunbiz)</description>
+    </item>
     <item>
       <title>Palo Alto Networks Acquires Israeli Startup Terra Security In Deal Worth Up To $550 Million</title>
       <link>https://vinnews.com/2026/12/26/palo-alto-networks-acquires-israeli-startup-terra-security-in-deal-worth-up-to-550-million/</link>

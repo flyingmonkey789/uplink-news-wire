@@ -1,5 +1,22 @@
 [
   {
+    "id": "S149",
+    "url": "https://biz.chosun.com/en/en-it/2026/12/28/Y4KRQUV4QBDNTFQIU3MBMWZS7A/",
+    "published": "2026-12-28T01:21:00Z",
+    "category": "Technology",
+    "source": "Chosunbiz",
+    "sector": "Automation & Observability",
+    "title": "Fortinet launches AI agent for network and security operations",
+    "summary": "Fortinet has launched an AI agent aimed at automating network and security operations, adding agentic AI tooling to its management stack for enterprise teams.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": "fortinet",
+    "origin": "query:major-vendors",
+    "added_at": "2026-12-28T02:54:24Z",
+    "image": "https://biz.chosun.com/resizer/v2/3O37FB6CKZC4PA2FHMHFA5DNQ4.jpg?auth=b7c99b3940d904066b70da9b0d1b12b5d98fc6088c33c86236cf6e9a7dcb494b&width=1200&height=630&smart=true"
+  },
+  {
     "id": "S148",
     "url": "https://vinnews.com/2026/12/26/palo-alto-networks-acquires-israeli-startup-terra-security-in-deal-worth-up-to-550-million/",
     "published": "2026-12-26T19:30:42Z",
