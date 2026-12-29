@@ -6,14 +6,22 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 12:31:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:03:17 +0000</lastBuildDate>
     <item>
-      <title>CISA confirms SonicWall auth bypass now exploited in attacks – Lifeboat News: The Blog</title>
-      <link>https://t.co/lNIKLiGA4N</link>
-      <guid isPermaLink="true">https://t.co/lNIKLiGA4N</guid>
+      <title>Citrix cloud breach exposes customer data, triggers widespread credential reset warning</title>
+      <link>https://www.networkworld.com/article/4265525/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-3.html</link>
+      <guid isPermaLink="true">https://www.networkworld.com/article/4265525/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-3.html</guid>
+      <pubDate>Tue, 29 Dec 2026 15:03:17 +0000</pubDate>
+      <category>Security</category>
+      <description>Citrix disclosed a breach of its Endpoint Management cloud production environment with customer data stolen, prompting credential rotation advice. (Source: Network World)</description>
+    </item>
+    <item>
+      <title>CISA adds critical SonicWall flaw to list of exploited vulnerabilities</title>
+      <link>https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities</link>
+      <guid isPermaLink="true">https://www.scworld.com/news/cisa-adds-critical-sonicwall-flaw-to-list-of-exploited-vulnerabilities</guid>
       <pubDate>Tue, 29 Dec 2026 12:31:06 +0000</pubDate>
       <category>Security</category>
-      <description>CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances. (Source: Howl.Link)</description>
+      <description>CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances. (Source: SC Media)</description>
     </item>
     <item>
       <title>CISA confirms SonicWall auth bypass now exploited in attacks</title>
@@ -22,6 +30,14 @@
       <pubDate>Tue, 29 Dec 2026 09:16:32 +0000</pubDate>
       <category>Security</category>
       <description>CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances. (Source: BleepingComputer)</description>
+    </item>
+    <item>
+      <title>[News] Optical Transceiver Prices Climb as DSP Supply Tightens, with 1.6T Modules Reportedly Up to 30% Higher</title>
+      <link>https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/</link>
+      <guid isPermaLink="true">https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/</guid>
+      <pubDate>Tue, 29 Dec 2026 08:02:38 +0000</pubDate>
+      <category>Markets</category>
+      <description>Optical transceiver prices are rising as DSP supply tightens, with reported 1.6T module prices up to 30% higher, a cost signal for AI networking budgets. (Source: TrendForce)</description>
     </item>
     <item>
       <title>Fortinet launches AI agent for network and security operations</title>
