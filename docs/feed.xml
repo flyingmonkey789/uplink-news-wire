@@ -6,7 +6,23 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 01:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:31:06 +0000</lastBuildDate>
+    <item>
+      <title>CISA confirms SonicWall auth bypass now exploited in attacks – Lifeboat News: The Blog</title>
+      <link>https://t.co/lNIKLiGA4N</link>
+      <guid isPermaLink="true">https://t.co/lNIKLiGA4N</guid>
+      <pubDate>Tue, 29 Dec 2026 12:31:06 +0000</pubDate>
+      <category>Security</category>
+      <description>CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances. (Source: Howl.Link)</description>
+    </item>
+    <item>
+      <title>CISA confirms SonicWall auth bypass now exploited in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:16:32 +0000</pubDate>
+      <category>Security</category>
+      <description>CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances. (Source: BleepingComputer)</description>
+    </item>
     <item>
       <title>Fortinet launches AI agent for network and security operations</title>
       <link>https://biz.chosun.com/en/en-it/2026/12/28/Y4KRQUV4QBDNTFQIU3MBMWZS7A/</link>

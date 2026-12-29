@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://t.co/lNIKLiGA4N",
+    "published": "2026-12-29T12:31:06Z",
+    "category": "Security",
+    "source": "Howl.Link",
+    "sector": "Network Security",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks – Lifeboat News: The Blog",
+    "summary": "CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances.",
+    "image": ""
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "published": "2026-12-29T09:16:32Z",
+    "category": "Security",
+    "source": "BleepingComputer",
+    "sector": "Network Security",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "summary": "CISA confirmed that a patched SonicWall authentication bypass flaw is being exploited in attacks, requiring federal agencies to act quickly on network security appliances.",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg"
+  },
+  {
     "url": "https://biz.chosun.com/en/en-it/2026/12/28/Y4KRQUV4QBDNTFQIU3MBMWZS7A/",
     "published": "2026-12-28T01:21:00Z",
     "category": "Technology",
