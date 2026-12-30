@@ -1,5 +1,22 @@
 [
   {
+    "id": "S156",
+    "url": "https://www.secnews.gr/en/762806/citrix-netscaler-cve-2026-19490/",
+    "published": "2026-12-30T16:57:20Z",
+    "category": "Security",
+    "source": "SecNews.gr",
+    "sector": "Network Security",
+    "title": "Citrix NetScaler: 94 sessions in 8 seconds – CVE-2026-19490",
+    "summary": "Citrix NetScaler authentication bypass is reported exploited in attacks, a flaw in widely deployed application-delivery and access gear.",
+    "score": 6,
+    "source_type": "media",
+    "is_primary": false,
+    "vendor_key": "citrix",
+    "origin": "query:network-gear-vulns",
+    "added_at": "2026-12-30T23:43:11Z",
+    "image": "https://cdnglobal.secnews.gr/wp-content/uploads/2026/12/30185835/citrix-netscaler-cve-2026-19490-hero.jpg"
+  },
+  {
     "id": "S155",
     "url": "https://businessnewsthisweek.com/business/d-link-launches-data-center-switches-and-optical-transceivers-for-ai-and-cloud-networks/",
     "published": "2026-12-30T10:37:33Z",
