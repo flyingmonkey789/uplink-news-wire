@@ -1,5 +1,15 @@
 [
   {
+    "url": "https://www.zscaler.com/kr/blogs/company-news/zscaler-partners-nozomi-networks-extend-zero-trust-security-industrial-edge",
+    "published": "2026-12-29T18:07:02Z",
+    "category": "Technology",
+    "source": "Zscaler",
+    "sector": "WAN & SASE",
+    "title": "Zscaler and Nozomi Networks Extend's Zero Trust Security",
+    "summary": "Zscaler and Nozomi Networks are extending their zero-trust integration to cover operational technology environments, adding a joint capability for industrial network security.",
+    "image": "https://www.zscaler.com/sites/default/files/images/blogs/OT%20systems_0.jpg"
+  },
+  {
     "url": "https://www.networkworld.com/article/4265525/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-3.html",
     "published": "2026-12-29T15:03:17Z",
     "category": "Security",

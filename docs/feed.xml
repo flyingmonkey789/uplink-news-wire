@@ -6,7 +6,15 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 15:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:07:02 +0000</lastBuildDate>
+    <item>
+      <title>Zscaler and Nozomi Networks Extend's Zero Trust Security</title>
+      <link>https://www.zscaler.com/kr/blogs/company-news/zscaler-partners-nozomi-networks-extend-zero-trust-security-industrial-edge</link>
+      <guid isPermaLink="true">https://www.zscaler.com/kr/blogs/company-news/zscaler-partners-nozomi-networks-extend-zero-trust-security-industrial-edge</guid>
+      <pubDate>Tue, 29 Dec 2026 18:07:02 +0000</pubDate>
+      <category>Technology</category>
+      <description>Zscaler and Nozomi Networks are extending their zero-trust integration to cover operational technology environments, adding a joint capability for industrial network security. (Source: Zscaler)</description>
+    </item>
     <item>
       <title>Citrix cloud breach exposes customer data, triggers widespread credential reset warning</title>
       <link>https://www.networkworld.com/article/4265525/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-3.html</link>
