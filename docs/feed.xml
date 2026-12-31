@@ -6,7 +6,15 @@
     <description>The enterprise networking news wire</description>
     <language>en-us</language>
     <atom:link href="https://networking.news/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 16:57:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:57:31 +0000</lastBuildDate>
+    <item>
+      <title>Cisco Secure AI Factory with NVIDIA Makes AI Easier to Deploy and Secure, Anywhere Organizations Need It</title>
+      <link>https://www.newswire.ca/fr/news-releases/cisco-secure-ai-factory-with-nvidia-makes-ai-easier-to-deploy-and-secure-anywhere-organizations-need-it-819055427.html</link>
+      <guid isPermaLink="true">https://www.newswire.ca/fr/news-releases/cisco-secure-ai-factory-with-nvidia-makes-ai-easier-to-deploy-and-secure-anywhere-organizations-need-it-819055427.html</guid>
+      <pubDate>Wed, 30 Dec 2026 17:57:31 +0000</pubDate>
+      <category>Technology</category>
+      <description>Cisco expands its Secure AI Factory offering with NVIDIA, packaging AI infrastructure and security for deployment across on-premises and other environments. (Source: PR Newswire Canada)</description>
+    </item>
     <item>
       <title>Citrix NetScaler: 94 sessions in 8 seconds – CVE-2026-19490</title>
       <link>https://www.secnews.gr/en/762806/citrix-netscaler-cve-2026-19490/</link>
